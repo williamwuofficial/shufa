@@ -22,12 +22,12 @@ export const del = (s: Name, id: string) => run<void>(s, 'readwrite', (o) => o.d
 export interface Settings {
   face: string; textId: string; rows: number; overlay: 'trace' | 'outline' | 'beside' | 'none'; strength: number;
   grid: 'mi' | 'tian' | 'jiu' | 'box' | 'none'; width: number; feel: number; dry: boolean; paper: 'rice' | 'red' | 'stele';
-  fingers: 'auto' | 'never' | 'always'; penSeen: boolean; panel: boolean; panelSide: 'right' | 'left'; lowLatency: boolean; awake: boolean; seal: string;
+  fingers: 'auto' | 'never' | 'always'; penSeen: boolean; panel: boolean; panelSide: 'right' | 'left'; awake: boolean; seal: string;
   pos: Record<string, number>;
 }
 export const DEFAULTS: Settings = {
   face: 'kai', textId: 'yong', rows: 2, overlay: 'trace', strength: 0.45, grid: 'mi', width: 0.16, feel: 1, dry: true, paper: 'rice',
-  fingers: 'auto', penSeen: false, panel: true, panelSide: 'right', lowLatency: true, awake: true, seal: '', pos: {},
+  fingers: 'auto', penSeen: false, panel: true, panelSide: 'right', awake: true, seal: '', pos: {},
 };
 const KEY = 'shufa.settings';
 export const settings: Settings = { ...DEFAULTS };

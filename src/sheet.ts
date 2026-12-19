@@ -24,8 +24,8 @@ export class Sheet {
     const mk = (n: string) => { const c = document.createElement('canvas'); c.className = n; root.append(c); return c; };
     this.c = { paper: mk('paper'), model: mk('model'), ink: mk('ink'), live: mk('live') };
     this.cursor = document.createElement('div'); this.cursor.className = 'tip'; root.append(this.cursor);
-    for (const k of ['paper', 'model', 'ink'] as const) this.x[k] = this.c[k].getContext('2d')!;
-    this.x.live = this.c.live.getContext('2d', { desynchronized: settings.lowLatency })!;
+    // Never use { desynchronized: true } here: on the Galaxy Tab S10 Ultra these see-through layers turn solid black.
+    for (const k of ['paper', 'model', 'ink', 'live'] as const) this.x[k] = this.c[k].getContext('2d')!;
     root.addEventListener('pointerdown', this.down); root.addEventListener('pointermove', this.move);
     root.addEventListener('pointerup', this.up); root.addEventListener('pointercancel', this.cancel);
     root.addEventListener('pointerleave', () => { this.cursor.style.opacity = '0'; });

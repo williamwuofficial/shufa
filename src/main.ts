@@ -246,7 +246,6 @@ function settingsDialog() {
     row('Pressure', feel, 'Right: thick strokes need less force. Left: press harder.'),
     row('Dry brush 飛白', pick('dry', [[true, 'On'], [false, 'Off']], none), 'Fast strokes break up, as when ink runs low. Applies to new strokes.'),
     row('Fingers on the paper', pick('fingers', [['auto', 'Until a pen is used'], ['never', 'Ignore'], ['always', 'Write']], none), 'Ignoring touch lets you rest your hand on the screen.'),
-    row('Low-latency ink', pick('lowLatency', [[true, 'On'], [false, 'Off']], () => location.reload()), 'Turn this off if strokes flicker while you write. Reloads the app.'),
     h('p', {}, h('small', {}, 'Hold the S Pen button while touching the paper to erase.')),
     h('h3', {}, 'Screen'),
     row('Tools on the', pick('panelSide', [['right', 'Left'], ['left', 'Right']], redraw), 'Choose the side your writing hand does not cover.'),

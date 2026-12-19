@@ -1,4 +1,4 @@
-:root { --felt: #2c3835; --felt2: #384743; --line: #4c5d58; --on: #eef1ec; --dim: #b3c0ba; --paper: #f5f4ef; --ink: #1b1a17; --soft: #625f57; --rule: #dcd9ce; --red: #b3291b; --kai: "sf-kai", "Kaiti TC", "BiauKai", "Noto Serif CJK TC", serif; }
+:root { color-scheme: only light; --felt: #2c3835; --felt2: #384743; --line: #4c5d58; --on: #eef1ec; --dim: #b3c0ba; --paper: #f5f4ef; --ink: #1b1a17; --soft: #625f57; --rule: #dcd9ce; --red: #b3291b; --kai: "sf-kai", "Kaiti TC", "BiauKai", "Noto Serif CJK TC", serif; }
 * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
 [hidden] { display: none !important; }
 html, body { height: 100%; margin: 0; overflow: hidden; overscroll-behavior: none; }
@@ -6,7 +6,7 @@ body { display: flex; flex-direction: column; height: 100dvh; background: var(--
 button, input, textarea, select { font: inherit; color: inherit; }
 button { min-height: 44px; padding: 0 14px; border: 1px solid var(--line); border-radius: 8px; background: var(--felt2); cursor: pointer; touch-action: manipulation; }
 button:disabled { opacity: .38; cursor: default; }
-button[aria-pressed=true], button[aria-checked=true] { background: var(--on); color: var(--ink); border-color: var(--on); }
+button[aria-pressed=true], button[aria-checked=true] { background: var(--on); color: var(--ink); border-color: var(--on); font-weight: 600; }
 :focus-visible { outline: 3px solid #e2a33c; outline-offset: 2px; }
 [lang=zh-Hant] { font-family: var(--kai); font-weight: 400; }
 
