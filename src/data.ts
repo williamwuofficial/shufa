@@ -4,7 +4,7 @@ import { isHan } from './types';
 const BASE = import.meta.env.BASE_URL;
 /** Files in public/data and public/fonts are cached for good. When one changes, give it a new number in NEWER; DATA_V covers the rest. */
 export const DATA_V = 1;
-const NEWER: Record<string, number> = { 'data/library.json': 2 };
+const NEWER: Record<string, number> = { 'data/library.json': 3 };
 export const url = (p: string) => `${BASE}${p}?v=${NEWER[p] ?? DATA_V}`;
 async function json<T>(p: string): Promise<T> { const r = await fetch(url(p)); if (!r.ok) throw new Error(`${p}: ${r.status}`); return r.json(); }
 

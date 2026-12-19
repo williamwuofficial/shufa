@@ -32,7 +32,14 @@ export const DEFAULTS: Settings = {
 const KEY = 'shufa.settings';
 export const settings: Settings = { ...DEFAULTS };
 try { Object.assign(settings, JSON.parse(localStorage.getItem(KEY) ?? '{}')); } catch { /* unreadable: start from defaults */ }
-export function saveSettings() { try { localStorage.setItem(KEY, JSON.stringify(settings)); } catch { /* storage blocked */ } }
+let cleared = false;
+export function saveSettings() { if (cleared) return; try { localStorage.setItem(KEY, JSON.stringify(settings)); } catch { /* storage blocked */ } }
+
+/** Deletes all writing, pieces, own texts and settings. Nothing is saved after this until the page is loaded again. */
+export async function clearAll() {
+  await Promise.all(STORES.map((s) => run<void>(s, 'readwrite', (o) => o.clear())));
+  cleared = true; localStorage.removeItem(KEY);
+}
 
 export async function backup() {
   const [sheets, pieces, texts] = await Promise.all([all('sheets'), all('pieces'), all('texts')]);

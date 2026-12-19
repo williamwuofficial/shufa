@@ -49,7 +49,9 @@ for (const l of readFileSync(new URL('../data/library.txt', import.meta.url), 'u
 }
 // Well-known readings kept although the cited page prints another one. Each has a reason.
 const ACCEPTED = { 兩岸猿聲啼不住: 'page prints 啼不盡 with 住 as the other reading; 住 is the version everyone learns',
-  謂之聖人: 'page prints the simplified form 圣 here', 至樂性餘: 'page prints 余, the simplified form of 餘' };
+  謂之聖人: 'page prints the simplified form 圣 here', 至樂性餘: 'page prints 余, the simplified form of 餘',
+  明鏡亦非臺: 'page prints 台, the simplified form of 臺, here but 臺 in the verse it answers', 佛道無上誓願成: 'page prints 無上佛道誓願成; this is the order chanted everywhere',
+  菩薩布施: 'page prints 佈施, a later form of 布施', 於念念中: 'page prints 唸唸, a typing slip for 念念' };
 let bad = 0, ok = 0;
 const work = texts.filter((t) => t.src).map((t) => async () => {
   const pages = await Promise.all(t.src.split(',').flatMap((p) => [get(p, 'raw'), get(p, 'render')]));

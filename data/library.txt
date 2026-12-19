@@ -349,42 +349,6 @@
 束帶矜莊，徘徊瞻眺。 | Girdle tied, dignified and grave; pace to and fro and gaze into the distance.
 孤陋寡聞，愚蒙等誚。 | Alone and little-learned, I am as open to ridicule as any fool.
 謂語助者，焉哉乎也。 | As for the grammatical particles, they are: yan, zai, hu, ye.
-# xinjing | calligraphy | 般若波羅蜜多心經 | The Heart Sutra | 玄奘譯 | tr. Xuanzang | Tang | 般若波羅蜜多心經_(玄奘) | 260 characters plus the title, and the text most often copied by hand as a meditation (抄經). Usually written in small regular script.
-觀自在菩薩， | The Bodhisattva Avalokiteshvara,
-行深般若波羅蜜多時， | while practising the deep perfection of wisdom,
-照見五蘊皆空， | saw clearly that all five aggregates are empty,
-度一切苦厄。 | and so passed beyond all suffering.
-舍利子， | Shariputra,
-色不異空，空不異色； | form is not different from emptiness; emptiness is not different from form.
-色即是空，空即是色。 | Form is emptiness; emptiness is form.
-受想行識，亦復如是。 | Feeling, perception, formations and consciousness are also like this.
-舍利子，是諸法空相， | Shariputra, all things are marked by emptiness:
-不生不滅，不垢不淨，不增不減。 | not arising, not ceasing; not stained, not pure; not increasing, not decreasing.
-是故空中無色， | Therefore in emptiness there is no form,
-無受想行識； | no feeling, perception, formations or consciousness;
-無眼耳鼻舌身意； | no eye, ear, nose, tongue, body or mind;
-無色聲香味觸法； | no sight, sound, smell, taste, touch or object of mind;
-無眼界，乃至無意識界； | no realm of sight, and so on to no realm of mind consciousness;
-無無明，亦無無明盡， | no ignorance and no end of ignorance,
-乃至無老死，亦無老死盡； | and so on to no old age and death, and no end of old age and death;
-無苦集滅道； | no suffering, origin, cessation or path;
-無智亦無得。 | no wisdom and no attainment.
-以無所得故， | Because there is nothing to attain,
-菩提薩埵，依般若波羅蜜多故， | the bodhisattva relies on the perfection of wisdom,
-心無罣礙； | and the mind is without hindrance.
-無罣礙故，無有恐怖， | Without hindrance there is no fear;
-遠離顛倒夢想，究竟涅槃。 | far from upside-down dreams and illusions, nirvana is reached.
-三世諸佛， | All buddhas of past, present and future
-依般若波羅蜜多故， | rely on the perfection of wisdom
-得阿耨多羅三藐三菩提。 | and attain supreme, perfect enlightenment.
-故知般若波羅蜜多， | Know therefore that the perfection of wisdom
-是大神咒，是大明咒， | is the great sacred mantra, the great bright mantra,
-是無上咒，是無等等咒， | the unsurpassed mantra, the unequalled mantra,
-能除一切苦，真實不虛。 | which can remove all suffering; it is true, not false.
-故說般若波羅蜜多咒， | So proclaim the mantra of the perfection of wisdom;
-即說咒曰： | proclaim it thus:
-揭諦揭諦，波羅揭諦， | Gate, gate, paragate – gone, gone, gone beyond,
-波羅僧揭諦，菩提薩婆訶。 | parasamgate, bodhi svaha – gone completely beyond; awakening, hail!
 # sanzijing | classics | 三字經（節錄） | Three Character Classic (opening) | 王應麟（傳） | attr. Wang Yinglin | Song | 新刊三字經,三字經釋句,三字經易解 | Excerpt. For centuries a child's first reader.
 人之初，性本善。 | People at birth are by nature good.
 性相近，習相遠。 | Their natures are alike; their habits set them apart.
@@ -680,6 +644,210 @@
 怒而飛，其翼若垂天之雲。 | When he rouses himself and flies, his wings are like clouds hung across the sky.
 是鳥也，海運，則將徙於南冥。 | When the sea begins to move, this bird sets off for the southern darkness.
 南冥者，天池也。 | The southern darkness is the Lake of Heaven.
+# xinjing | buddhist | 般若波羅蜜多心經 | The Heart Sutra | 玄奘譯 | tr. Xuanzang | Tang | 般若波羅蜜多心經_(玄奘) | 260 characters plus the title, and the text most often copied by hand as a meditation (抄經). Usually written in small regular script.
+觀自在菩薩， | The Bodhisattva Avalokiteshvara,
+行深般若波羅蜜多時， | while practising the deep perfection of wisdom,
+照見五蘊皆空， | saw clearly that all five aggregates are empty,
+度一切苦厄。 | and so passed beyond all suffering.
+舍利子， | Shariputra,
+色不異空，空不異色； | form is not different from emptiness; emptiness is not different from form.
+色即是空，空即是色。 | Form is emptiness; emptiness is form.
+受想行識，亦復如是。 | Feeling, perception, formations and consciousness are also like this.
+舍利子，是諸法空相， | Shariputra, all things are marked by emptiness:
+不生不滅，不垢不淨，不增不減。 | not arising, not ceasing; not stained, not pure; not increasing, not decreasing.
+是故空中無色， | Therefore in emptiness there is no form,
+無受想行識； | no feeling, perception, formations or consciousness;
+無眼耳鼻舌身意； | no eye, ear, nose, tongue, body or mind;
+無色聲香味觸法； | no sight, sound, smell, taste, touch or object of mind;
+無眼界，乃至無意識界； | no realm of sight, and so on to no realm of mind consciousness;
+無無明，亦無無明盡， | no ignorance and no end of ignorance,
+乃至無老死，亦無老死盡； | and so on to no old age and death, and no end of old age and death;
+無苦集滅道； | no suffering, origin, cessation or path;
+無智亦無得。 | no wisdom and no attainment.
+以無所得故， | Because there is nothing to attain,
+菩提薩埵，依般若波羅蜜多故， | the bodhisattva relies on the perfection of wisdom,
+心無罣礙； | and the mind is without hindrance.
+無罣礙故，無有恐怖， | Without hindrance there is no fear;
+遠離顛倒夢想，究竟涅槃。 | far from upside-down dreams and illusions, nirvana is reached.
+三世諸佛， | All buddhas of past, present and future
+依般若波羅蜜多故， | rely on the perfection of wisdom
+得阿耨多羅三藐三菩提。 | and attain supreme, perfect enlightenment.
+故知般若波羅蜜多， | Know therefore that the perfection of wisdom
+是大神咒，是大明咒， | is the great sacred mantra, the great bright mantra,
+是無上咒，是無等等咒， | the unsurpassed mantra, the unequalled mantra,
+能除一切苦，真實不虛。 | which can remove all suffering; it is true, not false.
+故說般若波羅蜜多咒， | So proclaim the mantra of the perfection of wisdom;
+即說咒曰： | proclaim it thus:
+揭諦揭諦，波羅揭諦， | Gate, gate, paragate – gone, gone, gone beyond,
+波羅僧揭諦，菩提薩婆訶。 | parasamgate, bodhi svaha – gone completely beyond; awakening, hail!
+# jingang | buddhist | 金剛經偈語 | Verses from the Diamond Sutra | 鳩摩羅什譯 | tr. Kumarajiva | Later Qin (402) | 金剛般若波羅蜜經_(鳩摩羅什) | Selections: the best-known lines of the sutra, ending with its closing verse.
+凡所有相，皆是虛妄。 | All appearances are empty and false.
+若見諸相非相，即見如來。 | If you see that all appearances are not appearances, you see the Buddha.
+知我說法，如筏喻者， | Know that the teachings I give are like a raft:
+法尚應捨，何況非法。 | even the teachings must be let go, how much more what is not the teaching.
+應無所住而生其心。 | Let the mind arise without resting on anything.
+過去心不可得，現在心不可得，未來心不可得。 | The past mind cannot be grasped; the present mind cannot be grasped; the future mind cannot be grasped.
+若以色見我，以音聲求我， | Whoever looks for me in form, or seeks me in sound,
+是人行邪道，不能見如來。 | walks a mistaken path and cannot see the Buddha.
+一切有為法，如夢幻泡影， | All conditioned things are like a dream, an illusion, a bubble, a shadow,
+如露亦如電，應作如是觀。 | like dew and like lightning. This is how to see them.
+# jingang1 | buddhist | 金剛經（首章） | The Diamond Sutra (opening) | 鳩摩羅什譯 | tr. Kumarajiva | Later Qin (402) | 金剛般若波羅蜜經_(鳩摩羅什) | Excerpt: the opening scene and Subhuti's question. A printed copy of this sutra from 868 is the oldest dated printed book known.
+如是我聞： | Thus have I heard.
+一時，佛在舍衛國祇樹給孤獨園， | Once, the Buddha was staying in Shravasti, in the Jeta Grove, in Anathapindada's park,
+與大比丘眾千二百五十人俱。 | together with a great assembly of 1,250 monks.
+爾時，世尊食時，著衣持缽， | At mealtime the World-Honoured One put on his robe, took up his bowl,
+入舍衛大城乞食。 | and went into the great city of Shravasti to beg for food.
+於其城中，次第乞已，還至本處。 | Having begged from house to house in the city, he came back to where he was staying.
+飯食訖，收衣缽，洗足已，敷座而坐。 | When he had eaten, he put away his robe and bowl, washed his feet, spread out his seat and sat down.
+時，長老須菩提，在大眾中，即從座起， | Then the elder Subhuti rose from his seat in the assembly,
+偏袒右肩，右膝著地，合掌恭敬。 | bared his right shoulder, knelt on his right knee, and respectfully joined his palms.
+而白佛言：希有世尊！ | He said to the Buddha: How rare you are, World-Honoured One!
+如來善護念諸菩薩，善付囑諸菩薩。 | The Buddha cares well for the bodhisattvas and instructs them well.
+世尊！善男子、善女人， | World-Honoured One, when good men and good women
+發阿耨多羅三藐三菩提心， | set their minds on supreme, perfect awakening,
+應云何住？云何降伏其心？ | where should they rest, and how should they master their minds?
+# pumen | buddhist | 觀世音菩薩普門品（節錄） | The Universal Gate of Guanyin (excerpts) | 鳩摩羅什譯 | tr. Kumarajiva | Later Qin (406) | 妙法蓮華經/25 | Excerpts from chapter 25 of the Lotus Sutra, often recited and copied on its own as the Guanyin Sutra.
+爾時無盡意菩薩，即從座起， | Then the bodhisattva Inexhaustible Intent rose from his seat,
+偏袒右肩，合掌向佛，而作是言： | bared his right shoulder, joined his palms towards the Buddha, and said:
+世尊，觀世音菩薩，以何因緣，名觀世音？ | World-Honoured One, why is the bodhisattva Guanyin called Hearer of the World's Sounds?
+佛告無盡意菩薩：善男子， | The Buddha said to Inexhaustible Intent: Good man,
+若有無量百千萬億眾生，受諸苦惱， | if countless millions of living beings who are suffering
+聞是觀世音菩薩，一心稱名， | hear of the bodhisattva Guanyin and call that name with all their heart,
+觀世音菩薩，即時觀其音聲，皆得解脫。 | Guanyin will at once hear their voices, and all will be set free.
+真觀清淨觀，廣大智慧觀， | Gaze of truth, gaze of purity, gaze of vast wisdom,
+悲觀及慈觀，常願常瞻仰。 | gaze of compassion, gaze of kindness: always long for it, always look up to it.
+無垢清淨光，慧日破諸闇， | Spotless, pure light, a sun of wisdom that breaks all darkness,
+能伏災風火，普明照世間。 | it can calm the winds and fires of disaster, and shines on all the world.
+妙音觀世音，梵音海潮音， | Wondrous voice, Hearer of the World's Sounds, voice of Brahma, voice of the ocean tide,
+勝彼世間音，是故須常念。 | surpassing every voice in the world: therefore always keep it in mind.
+念念勿生疑，觀世音淨聖， | Never for a moment doubt. Guanyin, the pure sage,
+於苦惱死厄，能為作依怙。 | in pain, in trouble, in the danger of death, can be your support.
+具一切功德，慈眼視眾生， | Having every virtue, with eyes of kindness watching living beings,
+福聚海無量，是故應頂禮。 | an ocean of gathered blessings without measure: therefore bow in reverence.
+# amituo | buddhist | 佛說阿彌陀經（節錄） | The Amitabha Sutra (excerpts) | 鳩摩羅什譯 | tr. Kumarajiva | Later Qin (402) | 佛說阿彌陀經 | Excerpts: the description of the Pure Land. A core text of Pure Land Buddhism, recited daily in many temples.
+爾時，佛告長老舍利弗： | Then the Buddha said to the elder Shariputra:
+從是西方過十萬億佛土， | West of here, beyond ten trillion buddha-lands,
+有世界名曰極樂。 | there is a world called Utmost Joy.
+其土有佛，號阿彌陀，今現在說法。 | In that land is a buddha named Amitabha, who is teaching there now.
+舍利弗！彼土何故名為極樂？ | Shariputra, why is that land called Utmost Joy?
+其國眾生無有眾苦， | The living beings of that country have none of the sufferings
+但受諸樂，故名極樂。 | and know only joys. So it is called Utmost Joy.
+極樂國土有七寶池， | In the land of Utmost Joy there are pools of the seven treasures
+八功德水充滿其中， | filled with water of the eight good qualities,
+池底純以金沙布地。 | their beds covered entirely with golden sand.
+池中蓮華，大如車輪， | The lotus flowers in the pools are as large as cartwheels:
+青色青光，黃色黃光， | the blue ones shine with blue light, the yellow with yellow light,
+赤色赤光，白色白光，微妙香潔。 | the red with red light, the white with white light, delicate, fragrant and pure.
+# weixin | buddhist | 華嚴經唯心偈 | "Mind Alone" Verses from the Avatamsaka Sutra | 實叉難陀譯 | tr. Shikshananda | Tang (699) | 大方廣佛華嚴經八十卷/19 | Excerpt from chapter 20 of the Flower Garland Sutra. The last four lines are often written alone as a scroll.
+心如工畫師，能畫諸世間， | The mind is like a skilled painter who can paint all the worlds;
+五蘊悉從生，無法而不造。 | the five aggregates are all born from it, and there is nothing it does not make.
+如心佛亦爾，如佛眾生然， | As the mind is, so is the Buddha; as the Buddha is, so are living beings.
+應知佛與心，體性皆無盡。 | Know that the nature of the Buddha and of the mind are both without end.
+若人知心行，普造諸世間， | Whoever knows that the workings of the mind create all the worlds
+是人則見佛，了佛真實性。 | sees the Buddha and understands the Buddha's true nature.
+若人欲了知，三世一切佛， | If you wish to understand all the buddhas of past, present and future,
+應觀法界性，一切唯心造。 | look into the nature of the whole universe: everything is made by mind alone.
+# gatha | buddhist | 佛門常誦偈 | Short Buddhist Verses | | from several sutras | | 增壹阿含經/卷第 01,大方廣佛華嚴經八十卷/14,大方廣佛華嚴經四十卷/40,六祖壇經/懺悔品 | Four short verses used in daily practice: the teaching of all buddhas, the three refuges, repentance and the four great vows. The first and third follow the sutras; the wording chanted today differs slightly (眾善奉行; 往昔所造諸惡業).
+諸惡莫作，諸善奉行， | Do no evil; practise all that is good;
+自淨其意，是諸佛教。 | purify your own mind: this is the teaching of all the buddhas.
+自歸於佛，當願眾生：紹隆佛種，發無上意。 | I take refuge in the Buddha. May all beings carry on the Buddha's line and set their minds on the highest.
+自歸於法，當願眾生：深入經藏，智慧如海。 | I take refuge in the Dharma. May all beings enter deeply into the scriptures, with wisdom like the sea.
+自歸於僧，當願眾生：統理大眾，一切無礙。 | I take refuge in the Sangha. May all beings live together as one community, with nothing in the way.
+我昔所造諸惡業，皆由無始貪恚癡， | All the harm I have done in the past came from greed, anger and delusion without beginning,
+從身語意之所生，一切我今皆懺悔。 | born of body, speech and mind. All of it I now repent.
+眾生無邊誓願度，煩惱無邊誓願斷， | Living beings are countless: I vow to save them. Afflictions are endless: I vow to cut them off.
+法門無盡誓願學，佛道無上誓願成。 | The teachings are limitless: I vow to learn them. The Buddha's Way is unsurpassed: I vow to attain it.
+# tanjing | buddhist | 六祖壇經偈語 | Verses from the Platform Sutra | 惠能 | Huineng | Tang | 六祖壇經/行由品 | The verse contest by which Huineng, a kitchen worker who could not read, became the Sixth Patriarch of Zen: first Shenxiu's verse, then Huineng's reply, then his words on awakening.
+身是菩提樹，心如明鏡臺。 | The body is the tree of awakening; the mind is like a bright mirror on its stand.
+時時勤拂拭，勿使惹塵埃。 | Wipe it diligently again and again, and let no dust gather.
+菩提本無樹，明鏡亦非臺。 | Awakening never had a tree; the bright mirror has no stand.
+本來無一物，何處惹塵埃。 | From the beginning there is not a single thing: where could dust gather?
+何期自性，本自清淨； | Who would have thought that one's own nature is pure from the beginning!
+何期自性，本不生滅； | Who would have thought that one's own nature was never born and never dies!
+何期自性，本自具足； | Who would have thought that one's own nature is complete in itself!
+何期自性，本無動搖； | Who would have thought that one's own nature never wavers!
+何期自性，能生萬法。 | Who would have thought that one's own nature can give rise to all things!
+# xinxin | buddhist | 信心銘（節錄） | Inscription on Trust in Mind (excerpts) | 僧璨（傳） | attr. Sengcan | Sui | 信心銘 | Excerpts: the opening and the close of a Zen poem attributed to the Third Patriarch. Even lines of four characters make neat columns.
+至道無難，唯嫌揀擇。 | The supreme Way is not difficult; it only dislikes picking and choosing.
+但莫憎愛，洞然明白。 | Just do not hate or love, and it is perfectly clear.
+毫釐有差，天地懸隔。 | Miss by a hair's breadth, and heaven and earth are set apart.
+欲得現前，莫存順逆。 | If you want it here before you, hold nothing for or against.
+違順相爭，是為心病。 | For and against in conflict: this is the sickness of the mind.
+不識玄旨，徒勞念靜。 | If you miss the deep meaning, quieting your thoughts is wasted effort.
+圓同太虛，無欠無餘。 | It is round as vast space, with nothing lacking and nothing left over.
+良由取捨，所以不如。 | Only because of grasping and rejecting does it seem otherwise.
+莫逐有緣，勿住空忍。 | Do not chase after conditions; do not settle in emptiness.
+一種平懷，泯然自盡。 | Keep an even mind, and it all fades away by itself.
+信心不二，不二信心。 | Trust and mind are not two; not-two is trust in mind.
+言語道斷，非去來今。 | Here the path of words is cut off: no past, no future, no present.
+# zhengdao | buddhist | 永嘉證道歌（節錄） | Song of Realising the Way (opening) | 玄覺 | Xuanjue of Yongjia | Tang | 永嘉證道歌 | Excerpts from a long Zen song, whose swinging lines of three and seven characters suit running script.
+君不見， | Have you not seen
+絕學無為閑道人，不除妄想不求真。 | the idle person of the Way, past learning, with nothing to do, who neither drives out delusion nor seeks the truth?
+無明實性即佛性，幻化空身即法身。 | The real nature of ignorance is buddha-nature; this empty, illusory body is the body of truth.
+法身覺了無一物，本源自性天真佛。 | Once you awaken to the body of truth, there is not a single thing; your own original nature is the true, natural Buddha.
+五蘊浮雲空去來，三毒水泡虛出沒。 | The five aggregates are floating clouds, coming and going in emptiness; the three poisons are bubbles, appearing and vanishing in vain.
+證實相，無人法， | Realise what is real, and there is no self and no thing;
+剎那滅卻阿鼻業。 | in an instant the deeds that lead to the lowest hell are wiped away.
+摩尼珠，人不識， | The wish-fulfilling jewel: people do not recognise it.
+如來藏裏親收得。 | It is found in person, within the treasury of the Buddha.
+# bada | buddhist | 佛說八大人覺經 | Sutra of the Eight Realisations of Great Beings | 安世高譯 | tr. An Shigao | Eastern Han | 佛說八大人覺經 | Complete. A short, plain guide to practice in even lines of four characters, good for a full sheet.
+為佛弟子，常於晝夜， | As a disciple of the Buddha, day and night,
+至心誦念，八大人覺： | recite with a sincere heart, and keep in mind, the eight realisations of great beings.
+第一覺悟：世間無常；國土危脆， | The first realisation: the world is impermanent; countries are fragile;
+四大苦空，五陰無我， | the four elements are suffering and empty; the five aggregates are without self;
+生滅變異，虛偽無主， | they arise, perish and change, false and without a master.
+心是惡源，形為罪藪， | The mind is the source of evil, the body a thicket of wrongs.
+如是觀察，漸離生死。 | Look at things in this way, and you gradually leave birth and death behind.
+第二覺知：多欲為苦； | The second realisation: many desires are suffering.
+生死疲勞，從貪慾起， | The weariness of birth and death comes from craving.
+少欲無為，身心自在。 | With few desires and nothing forced, body and mind are at ease.
+第三覺知：心無厭足， | The third realisation: the mind is never satisfied;
+唯得多求，增長罪惡； | it only seeks more, and wrongdoing grows.
+菩薩不爾，常念知足， | Bodhisattvas are not like this. They always remember to know what is enough,
+安貧守道，唯慧是業。 | live content in poverty and keep to the Way, with wisdom as their only work.
+第四覺知：懈怠墜落； | The fourth realisation: laziness leads to a fall.
+常行精進，破煩惱惡， | Always practise with energy, break the evil of the afflictions,
+摧伏四魔，出陰界獄。 | defeat the four demons, and escape the prison of the aggregates and realms.
+第五覺悟：愚癡生死； | The fifth realisation: ignorance is the cause of birth and death.
+菩薩常念，廣學多聞， | Bodhisattvas always remember to study widely and listen much,
+增長智慧，成就辯才， | to grow in wisdom and become skilled in speech,
+教化一切，悉以大樂。 | so as to teach everyone and give them all great joy.
+第六覺知：貧苦多怨，橫結惡緣； | The sixth realisation: poverty and hardship breed resentment, and needlessly create bad ties.
+菩薩布施，等念怨親， | Bodhisattvas give, and regard enemies and friends alike;
+不念舊惡，不憎惡人。 | they do not dwell on old wrongs or hate those who do evil.
+第七覺悟：五欲過患； | The seventh realisation: the five desires bring trouble.
+雖為俗人，不染世樂， | Even as a layperson, do not be stained by worldly pleasures;
+常念三衣，瓦缽法器， | always think of the three robes, the clay bowl and the tools of practice;
+志願出家，守道清白， | aspire to leave home, keep to the Way and stay pure,
+梵行高遠，慈悲一切。 | with noble conduct and compassion for all.
+第八覺知：生死熾然，苦惱無量； | The eighth realisation: birth and death are a blazing fire, with suffering beyond measure.
+發大乘心，普濟一切， | Set your mind on the Great Vehicle, to help everyone;
+願代眾生，受無量苦， | vow to bear measureless suffering in place of living beings,
+令諸眾生，畢竟大樂。 | and bring them all to the final great joy.
+如此八事，乃是諸佛，菩薩大人，之所覺悟， | These eight things are what the buddhas, bodhisattvas and great beings have realised.
+精進行道，慈悲修慧， | They walked the Way with energy, with compassion and growing wisdom;
+乘法身船，至涅槃岸。 | they rode the ship of the body of truth to the shore of nirvana.
+復還生死，度脫眾生。 | Then they came back to birth and death to set living beings free.
+以前八事，開導一切， | With these eight things they guide everyone,
+令諸眾生，覺生死苦， | so that living beings wake to the suffering of birth and death,
+捨離五欲，修心聖道。 | give up the five desires, and train the mind in the noble path.
+若佛弟子，誦此八事， | If a disciple of the Buddha recites these eight things,
+於念念中，滅無量罪， | then in thought after thought they wipe away measureless wrongs,
+進趣菩提，速登正覺， | move towards awakening, quickly reach true enlightenment,
+永斷生死，常住快樂。 | end birth and death for ever, and always dwell in joy.
+# yijiao | buddhist | 佛遺教經（節錄） | The Sutra of the Buddha's Last Teaching (excerpts) | 鳩摩羅什譯 | tr. Kumarajiva | Later Qin | 佛遺教經 | Excerpts. A well-known copy in small regular script, once credited to Wang Xizhi, made this a calligrapher's text too.
+釋迦牟尼佛，初轉法輪，度阿若憍陳如； | When Shakyamuni Buddha first turned the wheel of the teaching, he freed Ajnata Kaundinya;
+最後說法，度須跋陀羅。 | with his last teaching he freed Subhadra.
+所應度者，皆已度訖。 | All those he was to free had been freed.
+於娑羅雙樹間，將入涅槃。 | Between the twin sala trees, he was about to enter nirvana.
+是時中夜，寂然無聲， | It was the middle of the night, silent and without a sound.
+為諸弟子略說法要。 | For his disciples he briefly spoke the essentials of the teaching.
+汝等比丘，於我滅後， | Monks, after I am gone,
+當尊重珍敬波羅提木叉， | you should honour and treasure the rules of conduct,
+如闇遇明，貧人得寶。 | as if finding light in the dark, or as a poor person finds treasure.
+當知此則是汝等大師， | Know that they are your great teacher,
+若我住世，無異此也。 | no different from my living on in the world.
+制之一處，無事不辦。 | Hold the mind to one place, and there is nothing that cannot be done.
 # loushi | prose | 陋室銘 | Inscription on a Humble Room | 劉禹錫 | Liu Yuxi | Tang | 陋室銘 | Short enough to write whole on one sheet; a favourite for scrolls.
 山不在高，有仙則名。 | A mountain need not be high: with an immortal it is famous.
 水不在深，有龍則靈。 | Water need not be deep: with a dragon it has magic.

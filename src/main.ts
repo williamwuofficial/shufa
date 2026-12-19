@@ -140,7 +140,7 @@ function dialog(title: string, ...kids: (Node | false)[]) {
 }
 dlg.addEventListener('click', (e) => { if (e.target === dlg) dlg.close(); });
 
-const CATS: [string, string][] = [['basics', 'First strokes'], ['phrases', 'Blessings and mottos'], ['poems', 'Poems'], ['calligraphy', 'Copybook classics 碑帖名篇'], ['daoist', 'Daoist scriptures 道經'], ['classics', 'Philosophy and primers'], ['prose', 'Prose']];
+const CATS: [string, string][] = [['basics', 'First strokes'], ['phrases', 'Blessings and mottos'], ['poems', 'Poems'], ['calligraphy', 'Copybook classics 碑帖名篇'], ['daoist', 'Daoist scriptures 道經'], ['buddhist', 'Buddhist scriptures 佛經'], ['classics', 'Philosophy and primers'], ['prose', 'Prose']];
 async function libraryDialog(filter = '') {
   const done = new Map<string, number>();
   for (const s of await S.all('sheets').catch(() => [])) if (s.face === face()) done.set(s.textId, Object.keys(s.cells).filter((k) => !k.includes('.')).length);
@@ -258,9 +258,31 @@ function settingsDialog() {
     h('p', {}, `Styles and dictionaries are kept on the device after first use. Download the rest now (about ${total} MB in total) to work without internet.`), h('div', { class: 'row' }, offline, state),
     h('h3', {}, 'Your data'),
     h('p', {}, 'Your writing, texts and settings are stored only in this browser. Nothing is uploaded. Clearing the browser’s site data deletes them, so save a backup now and then.'), size,
-    h('div', { class: 'row' }, h('button', { onclick: async () => { await flush(); download(new File([await S.backup()], `shufa-backup-${new Date().toISOString().slice(0, 10)}.json`, { type: 'application/json' })); } }, 'Save backup'), h('button', { onclick: () => input.click() }, 'Restore backup'), input),
+    h('div', { class: 'row' }, h('button', { onclick: saveBackup }, 'Save backup'), h('button', { onclick: () => input.click() }, 'Restore backup'), h('button', { class: 'danger', onclick: () => void clearDialog() }, 'Clear all data'), input),
     h('h3', {}, 'Sources'),
     credits());
+}
+async function saveBackup() { await flush(); download(new File([await S.backup()], `shufa-backup-${new Date().toISOString().slice(0, 10)}.json`, { type: 'application/json' })); }
+async function clearDialog() {
+  await flush();
+  const [sheets, pieces, texts] = await Promise.all([S.all('sheets'), S.all('pieces'), S.all('texts')]).catch(() => [[], [], []]);
+  const n = (k: number, one: string, many: string) => `${k} ${k === 1 ? one : many}`;
+  const clear = async (files: boolean) => {
+    try {
+      clearTimeout(dirty); dirty = 0; await saving; await S.clearAll();
+      if (files) { // other apps can share this address, so only this app's own files go
+        if ('caches' in window) await Promise.all([caches.delete(DATA_CACHE), caches.delete(APP_CACHE)]);
+        const r = await navigator.serviceWorker?.getRegistration(import.meta.env.BASE_URL); if (r && new URL(r.scope).pathname === import.meta.env.BASE_URL) await r.unregister();
+      }
+      location.reload();
+    } catch (e) { console.error(e); toast('Could not clear the data. Close other tabs of this app and try again.'); }
+  };
+  dialog('Clear all data?', h('p', {}, `This deletes ${n(sheets.length, 'practice sheet', 'practice sheets')}, ${n(pieces.length, 'piece', 'pieces')} in My work, ${n(texts.length, 'text', 'texts')} of your own, and all settings from this device. It cannot be undone.`),
+    h('div', { class: 'row' }, h('button', { onclick: saveBackup }, 'Save a backup first'), h('button', { onclick: () => settingsDialog() }, 'Cancel')),
+    h('div', { class: 'row' }, h('button', { class: 'danger', onclick: () => void clear(false) }, 'Delete my writing and settings')),
+    h('p', {}, h('small', {}, 'Downloaded styles and dictionaries stay, so the app still works offline.')),
+    h('div', { class: 'row' }, h('button', { class: 'danger', onclick: () => void clear(true) }, 'Delete everything, including downloads')),
+    h('p', {}, h('small', {}, 'Do this while online: the app reloads and downloads what it needs again.')));
 }
 function credits() {
   const p = h('div'); p.innerHTML = `<p>The models are calligraphy fonts, so each character always looks the same. They are good for learning structure; for brush movement, also study rubbings and ink originals.</p>
