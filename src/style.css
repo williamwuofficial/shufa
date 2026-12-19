@@ -73,6 +73,6 @@ textarea, input[type=text] { width: 100%; background: #fffdf8; border: 1px solid
 @media (max-width: 1180px) and (orientation: landscape) { #main { grid-template-columns: 132px minmax(0, 1fr) 270px; } #main.flip { grid-template-columns: 270px minmax(0, 1fr) 132px; } #t-en { display: none; } }
 @media (orientation: portrait) {
   #main, #main.flip, #main.no-panel, #main.flip.no-panel { display: flex; flex-direction: column; } #main #stage { order: 1; flex: 1; } #main #tools { order: 2; flex: none; flex-direction: row; overflow-x: auto; align-items: stretch; } #main #panel { order: 3; flex: 0 0 30%; }
-  #tools > * { flex: none; } .seg { grid-template-columns: repeat(4, 62px); } .seg.small { grid-template-columns: repeat(6, 44px); } .slide { width: 130px; align-content: center; } .pair, .wide { align-content: center; } #t-en { display: none; }
+  #tools > * { flex: none; } .seg { grid-template-columns: repeat(4, 62px); } .seg.small { grid-template-columns: repeat(7, 44px); } .slide { width: 130px; align-content: center; } .pair, .wide { align-content: center; } #t-en { display: none; }
 }
 @media (max-width: 640px) { #top { flex-wrap: wrap; padding: 6px 8px; } #main { padding: 0 8px 8px; } .face i { display: none; } #top nav { margin-left: 0; } .set { grid-template-columns: 1fr; } .set small { grid-column: 1; } }

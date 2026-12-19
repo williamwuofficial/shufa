@@ -116,7 +116,7 @@ on('next', () => { void flush(); draw(Math.min(chars.length - 1, drill ? first +
 on('drill', () => { const i = at(); drill = !drill; sheet.current = 0; draw(i); });
 on('toggle-panel', () => { settings.panel = !settings.panel; saveSettings(); refresh(); panelKey = ''; });
 for (const b of $('overlay').children) b.addEventListener('click', () => { const i = at(); settings.overlay = (b as HTMLElement).dataset.v as typeof settings.overlay; draw(i, true); });
-for (const n of [1, 2, 3, 4, 5, 7]) $('rows').append(h('button', { role: 'radio', 'data-v': n, onclick: () => { const i = at(); settings.rows = n; draw(i, true); } }, String(n)));
+for (const n of [1, 2, 3, 4, 5, 6, 7]) $('rows').append(h('button', { role: 'radio', 'data-v': n, onclick: () => { const i = at(); settings.rows = n; draw(i, true); } }, String(n)));
 const strength = $<HTMLInputElement>('strength'), width = $<HTMLInputElement>('width');
 strength.value = String(settings.strength); width.value = String(settings.width);
 strength.addEventListener('input', () => { settings.strength = +strength.value; sheet.drawModel(); saveSettings(); });

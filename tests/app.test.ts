@@ -30,7 +30,7 @@ describe('styles', () => {
 });
 describe('layout', () => {
   it('maps every cell centre back to its own number', () => {
-    for (const beside of [false, true]) for (const rows of [1, 2, 3, 5, 7]) { const l = layout(970, 760, rows, beside); for (let i = 0; i < l.per; i++) { const [x, y] = cellAt(l, i); expect(hitCell(l, x + l.cell / 2, y + l.cell / 2)).toBe(i); } }
+    for (const beside of [false, true]) for (const rows of [1, 2, 3, 5, 6, 7]) { const l = layout(970, 760, rows, beside); for (let i = 0; i < l.per; i++) { const [x, y] = cellAt(l, i); expect(hitCell(l, x + l.cell / 2, y + l.cell / 2)).toBe(i); } }
   });
   it('writes the first column on the right', () => { const l = layout(970, 760, 2, false); expect(cellAt(l, 0)[0]).toBeGreaterThan(cellAt(l, 2)[0]); });
   it('gives even verses one column each', () => { expect(pieceRows(['牀前明月光', '疑是地上霜'], 10)).toBe(5); expect(pieceRows([], 4)).toBe(4); });
