@@ -4,7 +4,7 @@ import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
 const CACHE = new URL('../.cache/sources/', import.meta.url);
 mkdirSync(CACHE, { recursive: true });
 // Orthographic variants that editions use interchangeably.
-const VARIANTS = '岡崗 廻迴 藍籃 瀲澰 灩艷 與与 僊仙 舉擧 屬属 萬万 隨随 況况 陵凌 灩灧 難难 客客 慮虑 牀床 爲為 眾衆 說説 真眞 掛挂 煙烟 鐘鍾 采採 群羣 修脩 弦絃 閒間 間閒 迹跡 託托 俛俯 凋彫 稿稾 藁稾 淨净 并並 濛蒙 糸絲 游遊 鄰隣 氷冰 敘叙 敍叙 絜潔 沈沉 床牀 強强 內内 寔實 溫温 歎嘆 卻却 箋牋 宴讌 于於 後后 回迴 樽尊 荅答 厎砥 栖棲 唯惟 嶽岳 巖岩 猨猿 翫玩 鑑鑒 慼戚 早蚤 祇祗 飢饑 升陞 逎乃 迺乃 毀毁 飖颻 颻飖 笋筍 蘊藴 黃黄 教敎 絕絶 兩両 產産 凉涼 崑崐 薑姜 礙碍 舉擧 曈瞳 晝昼 抹抺 卽即 俠夾 裏裡 妝粧 辭辤 辨辯 亡逃 吳吴 歲嵗 陰隂 於扵 嶺岭 懷懐 靜静 將将 隨随 呂吕 隨隨 珍珎 果菓 邇迩 鳳鳯 蓋盖 克剋 競竸 映暎 操撡 彩綵 綿緜 敕勑 疏䟽 牆墻 牆𡓜 餐飡 糧粮 圓員 筍笋 蓑簑 不不 祗只 只祇 興興 顰嚬 亨享 烹亨 凋雕 咒呪 薩薩 覺覚 淵渊 曠旷 臥卧 皋睾 睾皐 尊罇 遙遥 髮髪 鬢鬓 鬚須 蘆芦 稅税 悅悦 盡尽 壹一 凌淩 恥耻 贊讚 沒没 戶户 錄録 虛虚 鄉鄕 污汙 缾瓶 槩概 青靑 鹹醎 黜絀 馮憑 遍徧 剋尅'.split(' ');
+const VARIANTS = '岡崗 廻迴 藍籃 瀲澰 灩艷 與与 僊仙 舉擧 屬属 萬万 隨随 況况 陵凌 灩灧 難难 客客 慮虑 牀床 爲為 眾衆 說説 真眞 掛挂 煙烟 鐘鍾 采採 群羣 修脩 弦絃 閒間 間閒 迹跡 託托 俛俯 凋彫 稿稾 藁稾 淨净 并並 濛蒙 糸絲 游遊 鄰隣 氷冰 敘叙 敍叙 絜潔 沈沉 床牀 強强 內内 寔實 溫温 歎嘆 卻却 箋牋 宴讌 于於 後后 回迴 樽尊 荅答 厎砥 栖棲 唯惟 嶽岳 巖岩 猨猿 翫玩 鑑鑒 慼戚 早蚤 祇祗 飢饑 升陞 逎乃 迺乃 毀毁 飖颻 颻飖 笋筍 蘊藴 黃黄 教敎 絕絶 兩両 產産 凉涼 崑崐 薑姜 礙碍 舉擧 曈瞳 晝昼 抹抺 卽即 俠夾 裏裡 妝粧 辭辤 辨辯 亡逃 吳吴 歲嵗 陰隂 於扵 嶺岭 懷懐 靜静 將将 隨随 呂吕 隨隨 珍珎 果菓 邇迩 鳳鳯 蓋盖 克剋 競竸 映暎 操撡 彩綵 綿緜 敕勑 疏䟽 牆墻 牆𡓜 餐飡 糧粮 圓員 筍笋 蓑簑 不不 祗只 只祇 興興 顰嚬 亨享 烹亨 凋雕 咒呪 薩薩 覺覚 淵渊 曠旷 臥卧 皋睾 睾皐 尊罇 遙遥 髮髪 鬢鬓 鬚須 蘆芦 稅税 悅悦 盡尽 壹一 凌淩 恥耻 贊讚 沒没 戶户 錄録 虛虚 鄉鄕 污汙 缾瓶 槩概 青靑 鹹醎 黜絀 馮憑 遍徧 剋尅 癡痴'.split(' ');
 const parent = {};
 const find = (c) => { while (parent[c]) c = parent[c]; return c; };
 for (const p of VARIANTS) { const [a, b] = [...p].map(find); if (a !== b) parent[a] = b; }
@@ -51,7 +51,7 @@ for (const l of readFileSync(new URL('../data/library.txt', import.meta.url), 'u
 const ACCEPTED = { 兩岸猿聲啼不住: 'page prints 啼不盡 with 住 as the other reading; 住 is the version everyone learns',
   謂之聖人: 'page prints the simplified form 圣 here', 至樂性餘: 'page prints 余, the simplified form of 餘',
   明鏡亦非臺: 'page prints 台, the simplified form of 臺, here but 臺 in the verse it answers', 佛道無上誓願成: 'page prints 無上佛道誓願成; this is the order chanted everywhere',
-  菩薩布施: 'page prints 佈施, a later form of 布施', 於念念中: 'page prints 唸唸, a typing slip for 念念' };
+  菩薩布施: 'page prints 佈施, a later form of 布施', 布施供養福無邊: 'as above', 於念念中: 'page prints 唸唸, a typing slip for 念念' };
 let bad = 0, ok = 0;
 const work = texts.filter((t) => t.src).map((t) => async () => {
   const pages = await Promise.all(t.src.split(',').flatMap((p) => [get(p, 'raw'), get(p, 'render')]));
