@@ -1,10 +1,10 @@
 """Builds everything in public/data and public/fonts from data/ plus the downloaded originals.
 Usage: python build-data.py <downloads dir> [data] [fonts]     needs fonttools, brotli, pypinyin, opencc-python-reimplemented
 The outputs are committed, so this only has to run when the library or a font changes. Sources are listed in public/CREDITS.txt."""
-import sys, json, re, gzip, os, glob
+import sys, json, re, gzip, os, glob, unicodedata
 from concurrent.futures import ProcessPoolExecutor
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-DL = sys.argv[1]; WHAT = sys.argv[2:] or ['data', 'fonts', 'samples']  # or face ids, e.g. "xing cao"
+DL = sys.argv[1]; WHAT = sys.argv[2:] or ['data', 'fonts', 'samples', 'taiwan']  # or face ids, e.g. "xing cao"
 OUT = ROOT + '/public/data'; FONTS = ROOT + '/public/fonts'
 os.makedirs(OUT, exist_ok=True); os.makedirs(FONTS, exist_ok=True); os.makedirs(OUT + '/strokes', exist_ok=True)
 han = lambda c: '\u3400' <= c <= '\u9fff' or '\U00020000' <= c <= '\U0003ffff'
@@ -82,6 +82,36 @@ def data():
     cm = common(); dump(OUT + '/variants.json', {k: ''.join(dict.fromkeys(x for x in w if len(x) == 1)) for k, w in variants().items() if k in cm and w})
     need = {c for t in lib for l in t['lines'] for c in l[0] if han(c)}
     print('library', len(lib), 'texts', sum(len(t['lines']) for t in lib), 'lines', len(need), 'distinct chars; no definition:', ''.join(c for c in need if c not in chars), '| no strokes:', ''.join(sorted(c for c in need if c not in {k for v in shards.values() for k in v})))
+
+def taiwan():
+    # Readings that differ in Taiwan, from the dictionary's own "Taiwan pr." notes. A note in brackets covers one meaning only, so it is left out.
+    cs = json.load(open(OUT + '/chars.json')); note = re.compile(r'Taiwan pr\. \[([^\]]+)\]')
+    sylls = {p.lower() for r in cs.values() for p, _ in r[0]} | {'shóu', 'dun', 'gu', 'tou', 'liang', 'liu', 'lu', 'bu', 'hang', 'lā'}
+    SKIP = set('載玩')  # the note covers one meaning only: 千載 stays zǎi, to play stays wán
+    ch = {}
+    for c, r in cs.items():
+        for p, d in r[0]:
+            # 曲 is also the simplified form of 麴: a note there says nothing about 曲 itself
+            if d.startswith('simplified form of') and any(not e.startswith('simplified form of') for _, e in r[0]): continue
+            for seg in d.split('; '):
+                m = note.fullmatch(seg)
+                if m and p == p.lower() and c not in SKIP and ' ' not in m[1]: ch.setdefault(c, {})[p] = m[1].lower()
+    def splits(s, n):
+        if not n: return [] if s else [[]]
+        return [[s[:k]] + r for k in range(1, min(6, len(s)) + 1) if s[:k] in sylls for r in splits(s[k:], n - 1)]
+    bare = lambda x: ''.join(c for c in unicodedata.normalize('NFD', x) if not unicodedata.combining(c))
+    def split(s, like):  # the cut closest to the mainland syllables: è rán, not èr án
+        return max(splits(s, len(like)), key=lambda r: sum(bare(a) == bare(b) for a, b in zip(r, like)), default=None)
+    words = {}
+    for l in open(OUT + '/words.txt'):
+        t, s, p, d = l.rstrip('\n').split('\t')
+        for seg in d.split('; '):
+            m = note.fullmatch(seg)
+            if m and t != '強行':  # 強行者有志 is qiáng
+                r = split(re.sub(r"[ ']", '', m[1].lower()), p.split(' ')) if len(p.split(' ')) == len(t) else None
+                if r: words[t] = [p.lower(), ' '.join(r)]
+                else: print('no split', t, m[1])
+    dump(ROOT + '/src/taiwan.json', dict(chars=ch, words=words)); print('taiwan', len(ch), 'chars', len(words), 'words')
 
 # id, source file, how: copy = original file untouched, full = repackaged, alias = missing traditional forms borrow the variant glyph
 FACES = [
@@ -169,6 +199,7 @@ if __name__ == '__main__':
     with ProcessPoolExecutor(6) as ex:
         fs = [ex.submit(face, a) for a in FACES if 'fonts' in WHAT or a[0] in WHAT]
         if 'data' in WHAT: data()
+        if 'taiwan' in WHAT: taiwan()
         if 'samples' in WHAT: samples()
         m = json.load(open(OUT + '/faces.json')) if os.path.exists(OUT + '/faces.json') else {}
         for r in fs:

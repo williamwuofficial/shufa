@@ -97,7 +97,7 @@ function panel(soon = false) {
   // Wait until the hand rests, so looking things up never competes with the ink.
   panelT = window.setTimeout(() => {
     if (!settings.panel) return;
-    const i = at(), key = `${sheetId}|${i}|${settings.reading}`; if (key === panelKey) return; panelKey = key;
+    const i = at(), key = `${sheetId}|${i}|${settings.reading}|${settings.region}`; if (key === panelKey) return; panelKey = key;
     void renderPanel($('panel'), { text, line: lineOf[i], lineStart: lineOf.indexOf(lineOf[i]), index: i, ch: chars[i], py: pinyin[i], face: face(), pinyin, go: (n) => draw(n) });
   }, soon ? 350 : 0);
 }
@@ -250,7 +250,8 @@ function settingsDialog() {
     h('p', {}, h('small', {}, 'Hold the S Pen button while touching the paper to erase.')),
     h('h3', {}, 'Screen'),
     row('Writing hand', pick('hand', [['right', 'Right'], ['left', 'Left']], redraw), 'Tools and meanings go on the opposite side, clear of your palm.'),
-    row('Readings', pick('reading', [['pinyin', 'Pinyin'], ['zhuyin', '注音 Zhuyin'], ['both', 'Both']], redraw), 'Shown above each character and in the dictionary. Mainland standard readings; a few differ in Taiwan.'),
+    row('Readings', pick('reading', [['pinyin', 'Pinyin'], ['zhuyin', '注音 Zhuyin'], ['both', 'Both']], redraw), 'Shown above each character and in the dictionary.'),
+    row('Pronunciation', pick('region', [['cn', 'Mainland'], ['tw', '臺灣 Taiwan']], redraw), 'Standard Mandarin as taught in each place. For example, 息 is xī (ㄒㄧ) on the mainland and xí (ㄒㄧˊ) in Taiwan.'),
     row('Keep screen on', pick('awake', [[true, 'On'], [false, 'Off']], () => void stayAwake())),
     !!document.documentElement.requestFullscreen && row('Full screen', h('button', { onclick: () => { void (document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen()); } }, 'Switch full screen')),
     h('h3', {}, 'Offline'),

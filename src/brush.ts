@@ -37,6 +37,9 @@ export class StrokePainter {
     this.mx = mx; this.my = my; this.n++;
   }
 
+  /** Where settled ink ends; the next piece starts here. */
+  get settled(): [number, number] { return [this.mx, this.my]; }
+
   end() { if (this.n > 1) this.curve(this.mx, this.my, this.sx, this.sy, this.sx, this.sy, this.r, this.r); }
 
   /** Draws from the settled ink to where the pen is now, on another canvas and without changing this stroke. */

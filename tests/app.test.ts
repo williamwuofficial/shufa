@@ -6,6 +6,7 @@ import { hits, spread } from '../src/brush';
 import { decodeCoverage, segment, splitLines } from '../src/data';
 import { cellAt, hitCell, layout, pieceRows } from '../src/layout';
 import { hanOf } from '../src/types';
+import { taiwan } from '../src/taiwan';
 import { zhuyin } from '../src/zhuyin';
 
 describe('library', () => {
@@ -38,6 +39,11 @@ describe('zhuyin', () => {
   it('converts every dictionary reading except interjections (hng), unknowns (xx) and unit characters (兙 shíkè)', () => {
     const odd = new Set(Object.values(chars as unknown as Record<string, [[string, string][]]>).flatMap((c) => c[0].map((r) => r[0])).filter((p) => /[a-zü]/i.test(zhuyin(p)))); expect([...odd].filter((p) => !/..(kè|wǎ|mǐ)$/.test(p) && !/^(h?[mn]+g?|xx)$/i.test(p.normalize('NFD').replace(/\p{M}/gu, '')))).toEqual([]);
   });
+});
+describe('Taiwan readings', () => {
+  const tw = (w: string, p: string) => taiwan([...w], p.split(' ')).join(' ');
+  it('changes readings that differ', () => { expect(tw('休息', 'xiū xi')).toBe('xiū xi'); expect(tw('氣息', 'qì xī')).toBe('qì xí'); expect(tw('危', 'wēi')).toBe('wéi'); expect(tw('星期', 'xīng qī')).toBe('xīng qí'); expect(tw('垃圾', 'lā jī')).toBe('lè sè'); });
+  it('leaves other readings of the same character alone', () => { expect(tw('千載', 'qiān zǎi')).toBe('qiān zǎi'); expect(tw('玩', 'wán')).toBe('wán'); expect(tw('和', 'hé')).toBe('hé'); expect(tw('長', 'cháng')).toBe('cháng'); expect(tw('曲水', 'qū shuǐ')).toBe('qū shuǐ'); expect(tw('強行者', 'qiáng xíng zhě')).toBe('qiáng xíng zhě'); });
 });
 describe('layout', () => {
   it('maps every cell centre back to its own number', () => {
