@@ -1,0 +1,477 @@
+# yong | basics | 永字八法 | The Eight Strokes of Yong | | | | | Traditionally the first character to master: 永 contains the eight basic brush strokes – dot, horizontal, vertical, hook, rising stroke, long sweep left, short sweep left and press right.
+永 | Eternal. One character holding all eight basic strokes.
+# strokes | basics | 基本筆畫 | Basic Stroke Practice | | | | | Simple characters that isolate one or two strokes at a time. Start here in regular script (楷書).
+一二三 | One, two, three: horizontals (橫)
+十土王 | Ten, earth, king: horizontals and verticals (橫豎)
+人大天 | Person, big, heaven: left sweep and right press (撇捺)
+小水永 | Small, water, eternal: hooks and dots (鉤點)
+口日田 | Mouth, sun, field: turning corners (折)
+心必成 | Heart, must, accomplish: curved hooks (彎鉤)
+# numbers | basics | 數字 | Numbers | | | | | Few strokes, so every wobble shows. Good warm-up.
+一二三四五 | One, two, three, four, five
+六七八九十 | Six, seven, eight, nine, ten
+百千萬 | Hundred, thousand, ten thousand
+# nature | basics | 日月山川 | Nature | | | | | Characters that began as pictures. Try these in seal script (篆書), where the pictures are still visible.
+日月星雲 | Sun, moon, star, cloud
+山川水火 | Mountain, river, water, fire
+金木土石 | Metal, wood, earth, stone
+風雨雪雷 | Wind, rain, snow, thunder
+梅蘭竹菊 | Plum blossom, orchid, bamboo, chrysanthemum: the "Four Gentlemen" of ink painting
+馬鳥魚龍 | Horse, bird, fish, dragon
+# fu | phrases | 福祿壽喜 | Blessing Characters | | | | | Single characters often written large on red paper and hung at home.
+福 | Good fortune. Hung at Lunar New Year, sometimes upside down, because "upside down" (倒) sounds like "arrived" (到).
+祿 | Prosperity; originally an official's salary
+壽 | Long life; a classic birthday gift
+喜 | Joy
+春 | Spring
+和 | Harmony
+靜 | Stillness
+道 | The Way
+禪 | Zen; meditation
+龍 | Dragon
+# mottos | phrases | 四字格言 | Four-Character Mottos | | | | | The usual format for a horizontal scroll (橫幅) over a desk or doorway.
+寧靜致遠 | Through stillness, reach far.
+厚德載物 | Great virtue can carry all things.
+自強不息 | Strengthen yourself without ceasing.
+天道酬勤 | Heaven rewards the diligent.
+上善若水 | The highest goodness is like water.
+海納百川 | The sea takes in a hundred rivers.
+淡泊明志 | Simple living makes one's purpose clear.
+知足常樂 | Know what is enough and you will always be content.
+學無止境 | Learning has no end.
+心想事成 | May what your heart wishes come true.
+# newyear | phrases | 新春吉語 | New Year Greetings | | | | | For red paper at Lunar New Year.
+恭賀新禧 | Respectful congratulations on the New Year
+萬事如意 | May all things go as you wish
+年年有餘 | May every year leave a surplus ("surplus" sounds like "fish")
+歲歲平安 | Peace and safety, year after year
+龍馬精神 | The spirit and energy of dragons and horses
+大吉大利 | Great luck and great profit
+# jingyesi | poems | 靜夜思 | Quiet Night Thought | 李白 | Li Bai | Tang | 靜夜思 | The best-known Chinese poem. This is the version taught in schools; older editions have 看月光 and 望山月.
+牀前明月光， | Before my bed, the bright moonlight –
+疑是地上霜。 | I took it for frost upon the ground.
+舉頭望明月， | I raise my head and gaze at the bright moon;
+低頭思故鄉。 | I lower it, and think of home.
+# guanquelou | poems | 登鸛雀樓 | Climbing Stork Tower | 王之渙 | Wang Zhihuan | Tang | 登鸛雀樓_(王之渙) | 
+白日依山盡， | The white sun sinks behind the hills;
+黃河入海流。 | The Yellow River flows into the sea.
+欲窮千里目， | To see a thousand miles further,
+更上一層樓。 | climb one more storey.
+# chunxiao | poems | 春曉 | Spring Dawn | 孟浩然 | Meng Haoran | Tang | 春曉_(孟浩然) | 
+春眠不覺曉， | Asleep in spring, I did not notice dawn;
+處處聞啼鳥。 | everywhere I hear the birds calling.
+夜來風雨聲， | In the night came the sound of wind and rain –
+花落知多少？ | who knows how many blossoms fell?
+# xiangsi | poems | 相思 | Red Beans of Longing | 王維 | Wang Wei | Tang | 相思 | Red beans (紅豆) are a traditional token of love.
+紅豆生南國， | Red beans grow in the southern lands;
+春來發幾枝？ | how many branches have budded this spring?
+願君多采擷， | I hope that you will gather many –
+此物最相思。 | nothing speaks of longing more than these.
+# luzhai | poems | 鹿柴 | Deer Enclosure | 王維 | Wang Wei | Tang | 輞川集_(王維)/鹿柴 | 
+空山不見人， | Empty hills, no one to be seen,
+但聞人語響。 | only the echo of people's voices.
+返景入深林， | Returning sunlight enters the deep forest
+復照青苔上。 | and shines again upon the green moss.
+# jiangxue | poems | 江雪 | River Snow | 柳宗元 | Liu Zongyuan | Tang | 江雪 | 
+千山鳥飛絕， | On a thousand hills, the birds have flown;
+萬徑人蹤滅。 | on ten thousand paths, all footprints are gone.
+孤舟蓑笠翁， | A lone boat, an old man in straw cape and hat,
+獨釣寒江雪。 | fishing alone in the cold river's snow.
+# youziyin | poems | 遊子吟 | Song of the Wandering Son | 孟郊 | Meng Jiao | Tang | 遊子吟_(孟郊) | 
+慈母手中線， | The thread in a loving mother's hands
+遊子身上衣。 | becomes the coat on her wandering son's back.
+臨行密密縫， | Before he leaves she sews it stitch by tight stitch,
+意恐遲遲歸。 | fearing he may be slow to return.
+誰言寸草心， | Who says the heart of an inch of grass
+報得三春暉？ | can repay the sunshine of a whole spring?
+# fengqiao | poems | 楓橋夜泊 | Night Mooring at Maple Bridge | 張繼 | Zhang Ji | Tang | 楓橋夜泊 | Often copied as calligraphy: steles of this poem stand at Hanshan Temple in Suzhou.
+月落烏啼霜滿天， | The moon sets, crows caw, frost fills the sky;
+江楓漁火對愁眠。 | river maples and fishing lights face my troubled sleep.
+姑蘇城外寒山寺， | From Cold Mountain Temple, outside Suzhou's walls,
+夜半鐘聲到客船。 | the midnight bell reaches the traveller's boat.
+# baidicheng | poems | 早發白帝城 | Leaving White Emperor City at Dawn | 李白 | Li Bai | Tang | 早發白帝城 | 
+朝辭白帝彩雲間， | At dawn I left White Emperor City among the coloured clouds;
+千里江陵一日還。 | a thousand miles to Jiangling, done in a single day.
+兩岸猿聲啼不住， | While gibbons on both banks were still calling,
+輕舟已過萬重山。 | my light boat had passed ten thousand mountains.
+# lushan | poems | 望廬山瀑布 | Viewing the Waterfall at Mount Lu | 李白 | Li Bai | Tang | 望廬山瀑布 | The second of two poems under this title.
+日照香爐生紫煙， | Sun lights Incense Burner Peak and raises purple mist;
+遙看瀑布挂前川。 | from afar, the waterfall hangs before the river.
+飛流直下三千尺， | It flies straight down three thousand feet,
+疑是銀河落九天。 | as if the Milky Way were falling from the highest heaven.
+# shanxing | poems | 山行 | Mountain Walk | 杜牧 | Du Mu | Tang | 山行_(杜牧) | 
+遠上寒山石徑斜， | Far up the cold mountain, a stony path slants;
+白雲生處有人家。 | where the white clouds rise, there are houses.
+停車坐愛楓林晚， | I stop my carriage for love of the maple woods at dusk;
+霜葉紅於二月花。 | frosted leaves redder than the flowers of spring.
+# huixiang | poems | 回鄉偶書 | On Returning Home | 賀知章 | He Zhizhang | Tang | 回鄉偶書_(少小離家老大回) | He Zhizhang was himself a celebrated cursive-script calligrapher. First of two poems.
+少小離家老大回， | I left home young and come back old;
+鄉音無改鬢毛衰。 | my accent unchanged, my temples thinned.
+兒童相見不相識， | The children see me and do not know me;
+笑問客從何處來。 | smiling, they ask: "Guest, where are you from?"
+# chunwang | poems | 春望 | Spring View | 杜甫 | Du Fu | Tang | 春望 | Written in 757 in rebel-occupied Chang'an.
+國破山河在， | The state is broken; hills and rivers remain.
+城春草木深。 | Spring in the city: grass and trees grow thick.
+感時花濺淚， | Moved by the times, flowers draw tears;
+恨別鳥驚心。 | hating separation, birds startle the heart.
+烽火連三月， | Beacon fires have burned for three months on end;
+家書抵萬金。 | a letter from home is worth ten thousand in gold.
+白頭搔更短， | I scratch my white hair and it grows thinner,
+渾欲不勝簪。 | until it can scarcely hold a pin.
+# jiangjinjiu | poems | 將進酒（節錄） | Bring in the Wine (opening) | 李白 | Li Bai | Tang | 將進酒_(李白) | Excerpt. Its sweep suits running or cursive script.
+君不見， | Do you not see
+黃河之水天上來， | the waters of the Yellow River come down from heaven,
+奔流到海不復回。 | rush to the sea and never return?
+君不見， | Do you not see
+高堂明鏡悲白髮， | in the bright mirrors of high halls, grief over white hair –
+朝如青絲暮成雪。 | at dawn like black silk, by evening turned to snow?
+人生得意須盡歡， | When life goes well, enjoy it to the full;
+莫使金樽空對月。 | never let the golden cup stand empty before the moon.
+天生我材必有用， | Heaven gave me talent, and it must have a use;
+千金散盡還復來。 | a thousand in gold, all spent, will come back again.
+# tixilin | poems | 題西林壁 | Written on the Wall of West Forest Temple | 蘇軾 | Su Shi | Song | 題西林壁 | Su Shi ranks among the Four Masters of Song calligraphy.
+橫看成嶺側成峰， | From the front a ridge, from the side a peak;
+遠近高低各不同。 | far, near, high, low – each view is different.
+不識廬山真面目， | I cannot know the true face of Mount Lu
+只緣身在此山中。 | simply because I am in the mountain's midst.
+# yinhu | poems | 飲湖上初晴後雨 | Drinking on the Lake, First Sun, Then Rain | 蘇軾 | Su Shi | Song | 飲湖上初晴後雨其一,飲湖上初晴後雨其二 | About West Lake in Hangzhou; Xizi is the legendary beauty Xi Shi.
+水光瀲灩晴方好， | Light ripples on the water: lovely in clear weather.
+山色空濛雨亦奇。 | Hills veiled in mist: wondrous, too, in the rain.
+欲把西湖比西子， | If you compare West Lake to the beauty Xizi,
+淡妝濃抹總相宜。 | light make-up or heavy, both become her.
+# yuanri | poems | 元日 | New Year's Day | 王安石 | Wang Anshi | Song | 元日_(王安石) | 
+爆竹聲中一歲除， | Amid the sound of firecrackers the old year ends;
+春風送暖入屠蘇。 | the spring wind brings warmth into the Tusu wine.
+千門萬戶曈曈日， | On a thousand gates, ten thousand doors, the sun grows bright;
+總把新桃換舊符。 | everyone swaps old peachwood charms for new.
+# shuidiao | poems | 水調歌頭・明月幾時有 | When Will the Bright Moon Appear? | 蘇軾 | Su Shi | Song | 水調歌頭_(明月幾時有) | Written at the Mid-Autumn Festival of 1076, thinking of his brother.
+明月幾時有？ | When will the bright moon appear?
+把酒問青天。 | Wine cup in hand, I ask the blue sky.
+不知天上宮闕， | I do not know, in the palaces of heaven,
+今夕是何年。 | what year it is tonight.
+我欲乘風歸去， | I wish to ride the wind and return there,
+又恐瓊樓玉宇， | yet fear those crystal towers and halls of jade:
+高處不勝寒。 | so high up, the cold would be too much to bear.
+起舞弄清影， | I rise and dance, playing with my clear shadow –
+何似在人間。 | how can that compare with being among people?
+轉朱閣， | The moon rounds the red pavilion,
+低綺戶， | stoops to the carved windows,
+照無眠。 | shines on the sleepless.
+不應有恨， | It should bear us no grudge –
+何事長向別時圓？ | why then is it always full when we are parted?
+人有悲歡離合， | People have sorrow and joy, parting and reunion;
+月有陰晴圓缺， | the moon has dark and clear, full and waning.
+此事古難全。 | Since ancient times this has never been perfect.
+但願人長久， | I only wish that we may live long
+千里共嬋娟。 | and share this lovely moon, a thousand miles apart.
+# yinjiu | poems | 飲酒・其五 | Drinking Wine, No. 5 | 陶淵明 | Tao Yuanming | Eastern Jin | 飲酒二十首 | 
+結廬在人境， | I built my hut where people live,
+而無車馬喧。 | yet there is no noise of carts and horses.
+問君何能爾？ | You ask me how this can be so?
+心遠地自偏。 | When the heart is far away, the place becomes remote.
+採菊東籬下， | Picking chrysanthemums by the eastern fence,
+悠然見南山。 | at ease, I see the southern hills.
+山氣日夕佳， | The mountain air is fine at evening;
+飛鳥相與還。 | flying birds return together.
+此中有真意， | In this there is true meaning;
+欲辨已忘言。 | I would explain it, but have already forgotten the words.
+# duange | poems | 短歌行（節錄） | Short Song (opening) | 曹操 | Cao Cao | Eastern Han | 短歌行_(曹操) | Excerpt. Lines of four characters make neat columns.
+對酒當歌， | Facing wine, one should sing:
+人生幾何？ | how long does a life last?
+譬如朝露， | It is like the morning dew;
+去日苦多。 | so many days, alas, are already gone.
+慨當以慷， | The song is loud and stirring,
+憂思難忘。 | yet my cares are hard to forget.
+何以解憂？ | What can dissolve my sorrow?
+唯有杜康。 | Only the wine of Du Kang.
+# lanting | calligraphy | 蘭亭集序 | Preface to the Orchid Pavilion Collection | 王羲之 | Wang Xizhi | Eastern Jin | 蘭亭集序 | Written in 353. The original manuscript, lost long ago and known through Tang copies, is celebrated as the greatest running script ever written. Try it in 行書.
+永和九年，歲在癸丑， | In the ninth year of Yonghe, the year guichou,
+暮春之初，會于會稽山陰之蘭亭， | at the start of late spring, we met at the Orchid Pavilion in Shanyin, Kuaiji,
+脩禊事也。 | to hold the purification rite.
+羣賢畢至，少長咸集。 | All the worthy men came; young and old gathered together.
+此地有崇山峻嶺，茂林脩竹； | Here are lofty mountains and steep ridges, dense woods and tall bamboo,
+又有清流激湍，映帶左右。 | and clear streams and rushing rapids, gleaming like a belt on either side.
+引以為流觴曲水， | We drew the water into a winding channel to float our wine cups,
+列坐其次， | and sat in order along it.
+雖無絲竹管絃之盛， | Though we lacked the splendour of strings and pipes,
+一觴一詠， | a cup of wine, then a poem,
+亦足以暢敘幽情。 | was enough to let us speak freely of our deepest feelings.
+是日也，天朗氣清，惠風和暢。 | That day the sky was bright, the air clear, the breeze gentle and mild.
+仰觀宇宙之大， | Looking up, we saw the vastness of the universe;
+俯察品類之盛， | looking down, the abundance of living things.
+所以遊目騁懷， | So we let our eyes wander and our hearts run free,
+足以極視聽之娛， | enough to exhaust the pleasures of sight and sound:
+信可樂也。 | this was truly a joy.
+夫人之相與，俯仰一世， | People keep company with one another, and a lifetime passes in a nod.
+或取諸懷抱，悟言一室之內； | Some share what they hold in their hearts, talking together in one room;
+或因寄所託，放浪形骸之外。 | some follow what they love, roaming free beyond the bounds of the body.
+雖趣舍萬殊，靜躁不同， | Though their choices differ in ten thousand ways, and some are calm, some restless,
+當其欣於所遇，暫得於己， | when they delight in what they meet and possess it for a moment,
+快然自足，不知老之將至。 | they are content, and do not notice that old age is coming.
+及其所之既倦，情隨事遷， | But when they tire of what they sought, feelings shift with events,
+感慨係之矣。 | and deep sighs follow.
+向之所欣，俛仰之閒，已為陳迹， | What once gave joy is, in the space of a nod, already a relic of the past,
+猶不能不以之興懷； | and still we cannot help being moved by it.
+況脩短隨化，終期於盡。 | All the more since life, long or short, follows change and must come to an end.
+古人云：「死生亦大矣。」 | The ancients said: "Death and life are great matters indeed."
+豈不痛哉！ | How could this not be painful!
+每覽昔人興感之由，若合一契， | Whenever I read what moved people of the past, it matches like two halves of a tally;
+未嘗不臨文嗟悼，不能喻之於懷。 | I always grieve over their writing, and cannot explain it to myself.
+固知一死生為虛誕， | I know well that it is empty talk to say life and death are the same,
+齊彭殤為妄作。 | and false to equate long life with early death.
+後之視今，亦猶今之視昔，悲夫！ | Those who come later will look on us as we now look on the past. How sad!
+故列敘時人，錄其所述， | So I have listed those present and recorded what they wrote.
+雖世殊事異，所以興懷，其致一也。 | Though the world changes and affairs differ, what stirs the heart is the same.
+後之覽者，亦將有感於斯文。 | Those who read this later will also, I think, be moved by these words.
+# qianziwen | calligraphy | 千字文 | The Thousand Character Classic | 周興嗣 | Zhou Xingsi | Liang (6th century) | 千字文 | One thousand different characters in rhyme, the standard copybook text for calligraphers since the 6th century. Zhiyong, Huaisu and Zhao Mengfu all left famous versions. The complete text.
+天地玄黃，宇宙洪荒。 | Heaven is dark and earth is yellow; the universe is vast and wild.
+日月盈昃，辰宿列張。 | Sun and moon wax and wane; the stars are arrayed across the sky.
+寒來暑往，秋收冬藏。 | Cold comes as heat departs; autumn for harvest, winter for storing.
+閏餘成歲，律呂調陽。 | Leap months complete the year; the pitch pipes tune the seasons.
+雲騰致雨，露結為霜。 | Clouds rise and bring rain; dew congeals into frost.
+金生麗水，玉出崑岡。 | Gold comes from the Li River, jade from the Kunlun ridge.
+劍號巨闕，珠稱夜光。 | The famed sword is called Juque; the famed pearl, Night Glow.
+果珍李柰，菜重芥薑。 | Of fruits, plums and crab-apples are prized; of vegetables, mustard and ginger.
+海鹹河淡，鱗潛羽翔。 | The sea is salty, rivers are fresh; scaled things dive, feathered things soar.
+龍師火帝，鳥官人皇。 | The Dragon Teacher and Fire Emperor, the Bird Officer and Sovereign of Men;
+始制文字，乃服衣裳。 | then writing was first created, and people began to wear clothes.
+推位讓國，有虞陶唐。 | They gave up the throne and yielded the state: Shun of Yu and Yao of Tang.
+弔民伐罪，周發殷湯。 | They comforted the people and punished the guilty: Fa of Zhou and Tang of Yin.
+坐朝問道，垂拱平章。 | Seated at court they asked about the Way; with folded hands they governed in peace.
+愛育黎首，臣伏戎羌。 | They loved and nurtured the common people; the western tribes submitted.
+遐邇壹體，率賓歸王。 | Far and near became one body, and all came to follow the king.
+鳴鳳在竹，白駒食場。 | The phoenix sings among the bamboo; the white colt feeds in the field.
+化被草木，賴及萬方。 | Good influence covers even grass and trees, and its benefit reaches every land.
+蓋此身髮，四大五常。 | This body and hair: four great elements and five constant virtues.
+恭惟鞠養，豈敢毀傷。 | Respectfully remember who raised you; how dare you harm it?
+女慕貞絜，男效才良。 | Women admire chastity and purity; men emulate talent and goodness.
+知過必改，得能莫忘。 | Know your faults and correct them; once you have an ability, do not lose it.
+罔談彼短，靡恃己長。 | Do not talk of others' shortcomings, nor rely on your own strengths.
+信使可覆，器欲難量。 | Let your word bear testing; let your capacity be hard to measure.
+墨悲絲染，詩讚羔羊。 | Mozi grieved that silk is stained by dye; the Odes praise the pure lamb.
+景行維賢，克念作聖。 | Admire noble conduct and be worthy; master your thoughts and become a sage.
+德建名立，形端表正。 | Build virtue and your name will stand; hold yourself straight and you will look upright.
+空谷傳聲，虛堂習聽。 | An empty valley carries sound; a bare hall repeats what it hears.
+禍因惡積，福緣善慶。 | Misfortune comes from accumulated evil; blessing follows from goodness.
+尺璧非寶，寸陰是競。 | A foot-wide jade is no treasure; an inch of time is worth striving for.
+資父事君，曰嚴與敬。 | Serve your father and your lord with gravity and respect.
+孝當竭力，忠則盡命。 | In filial duty use all your strength; in loyalty, give your life.
+臨深履薄，夙興溫凊。 | Tread as if on thin ice over the deep; rise early, keep parents warm and cool.
+似蘭斯馨，如松之盛。 | Be fragrant as the orchid, flourishing as the pine.
+川流不息，淵澄取映。 | Like a river, flow without rest; like a clear pool, reflect.
+容止若思，言辭安定。 | Bear yourself as if in thought; speak with calm and certainty.
+篤初誠美，慎終宜令。 | An earnest beginning is truly fine; a careful ending is better still.
+榮業所基，籍甚無竟。 | On this a glorious career is founded, and its fame has no end.
+學優登仕，攝職從政。 | Excel in learning and enter office; take up duties and join in government.
+存以甘棠，去而益詠。 | They spared the sweet pear tree in his memory; once gone, he was praised the more.
+樂殊貴賤，禮別尊卑。 | Music differs for high and low; ritual separates noble and humble.
+上和下睦，夫唱婦隨。 | When those above are harmonious, those below are friendly; husband leads, wife follows.
+外受傅訓，入奉母儀。 | Outside, accept the teacher's instruction; at home, follow your mother's example.
+諸姑伯叔，猶子比兒。 | Honour all aunts and uncles; treat nephews as your own sons.
+孔懷兄弟，同氣連枝。 | Cherish your brothers: the same breath, branches of one tree.
+交友投分，切磨箴規。 | Choose friends who suit you; polish and advise one another.
+仁慈隱惻，造次弗離。 | Kindness and compassion: never abandon them, even in haste.
+節義廉退，顛沛匪虧。 | Integrity, justice, honesty, modesty: do not fail in them, even in hardship.
+性靜情逸，心動神疲。 | A quiet nature brings ease; a restless heart tires the spirit.
+守真志滿，逐物意移。 | Keep to the true and the will is full; chase after things and the mind wavers.
+堅持雅操，好爵自縻。 | Hold firmly to refined principles, and a good position will come by itself.
+都邑華夏，東西二京。 | The great cities of China: the eastern and western capitals.
+背邙面洛，浮渭據涇。 | One backs on Mount Mang and faces the Luo; one floats on the Wei and leans on the Jing.
+宮殿盤鬱，樓觀飛驚。 | Palaces wind in dense array; towers soar and startle.
+圖寫禽獸，畫彩仙靈。 | Birds and beasts are depicted; immortals and spirits painted in colour.
+丙舍傍啟，甲帳對楹。 | Side halls open to either side; jewelled curtains face the columns.
+肆筵設席，鼓瑟吹笙。 | Feasts are spread and mats laid out; zithers are strummed and pipes blown.
+升階納陛，弁轉疑星。 | They climb the stairs and enter the steps; their turning caps look like stars.
+右通廣內，左達承明。 | To the right it leads to the Guangnei Hall, to the left it reaches the Chengming.
+既集墳典，亦聚羣英。 | Here the ancient books are collected, and here the brilliant gather too.
+杜稾鍾隸，漆書壁經。 | Du's drafts and Zhong's clerical script, lacquer-written books and classics from the wall.
+府羅將相，路俠槐卿。 | In the offices, rows of generals and ministers; along the roads, high lords.
+戶封八縣，家給千兵。 | Their households are granted eight counties; their families are given a thousand soldiers.
+高冠陪輦，驅轂振纓。 | Tall-hatted, they attend the carriage; wheels race and tassels shake.
+世祿侈富，車駕肥輕。 | Hereditary stipends make them lavishly rich; light carriages, sleek horses.
+策功茂實，勒碑刻銘。 | Their merits are recorded as great and real, engraved on steles and inscribed.
+磻溪伊尹，佐時阿衡。 | Lü Shang of Panxi and Yi Yin: ministers who aided their age.
+奄宅曲阜，微旦孰營。 | At Qufu the estate was founded; who but Dan, Duke of Zhou, could have built it?
+桓公匡合，濟弱扶傾。 | Duke Huan set the realm right and united it, helped the weak and propped up the falling.
+綺迴漢惠，說感武丁。 | Qi Liji turned the fate of Emperor Hui of Han; Fu Yue moved King Wu Ding.
+俊乂密勿，多士寔寧。 | The talented worked tirelessly; with many such men, there was peace.
+晉楚更霸，趙魏困橫。 | Jin and Chu took turns as hegemon; Zhao and Wei were trapped by the Horizontal Alliance.
+假途滅虢，踐土會盟。 | Borrowing the road, Jin destroyed Guo; at Jiantu the lords met and swore an oath.
+何遵約法，韓弊煩刑。 | Xiao He kept to simple laws; Han Fei was ruined by harsh punishments.
+起翦頗牧，用軍最精。 | Bai Qi, Wang Jian, Lian Po, Li Mu: the most skilled in the use of armies.
+宣威沙漠，馳譽丹青。 | Their might reached the deserts; their fame was preserved in paintings.
+九州禹跡，百郡秦并。 | The Nine Provinces bear the traces of Yu; a hundred commanderies were united by Qin.
+嶽宗泰岱，禪主云亭。 | Of sacred peaks, Mount Tai is chief; the rites to earth were held at Yunyun and Tingting.
+雁門紫塞，雞田赤城。 | Wild Goose Gate and the Purple Frontier, Jitian and the Red City;
+昆池碣石，鉅野洞庭。 | Lake Kunming and Mount Jieshi, the Juye marsh and Lake Dongting:
+曠遠綿邈，巖岫杳冥。 | vast, distant, stretching without end, cliffs and caves deep and dark.
+治本於農，務茲稼穡。 | Good government is rooted in farming; attend to sowing and reaping.
+俶載南畝，我藝黍稷。 | Work begins in the southern fields; I plant the millet.
+稅熟貢新，勸賞黜陟。 | Pay tax with ripe grain and offer the new; encourage and reward, demote and promote.
+孟軻敦素，史魚秉直。 | Mencius valued simplicity; Shi Yu held to honesty.
+庶幾中庸，勞謙謹敕。 | To come near the golden mean, be hard-working, modest and careful.
+聆音察理，鑒貌辨色。 | Listen to the tone and examine the reasoning; study the face and discern the mood.
+貽厥嘉猷，勉其祗植。 | Leave behind good counsel, and urge others to establish themselves with respect.
+省躬譏誡，寵增抗極。 | Examine yourself when criticised; when favour grows, beware its peak.
+殆辱近恥，林皋幸即。 | When disgrace and shame draw near, be glad to retire to woods and marshes.
+兩疏見機，解組誰逼。 | The two Shus saw the moment and untied their seals of office; who forced them?
+索居閒處，沉默寂寥。 | Live alone and at leisure, silent and still.
+求古尋論，散慮逍遙。 | Seek out the ancients and their discussions; scatter your cares and roam free.
+欣奏累遣，慼謝歡招。 | Let joy come and burdens be sent away; sorrow departs and delight is invited.
+渠荷的歷，園莽抽條。 | Lotuses in the channel shine bright; grasses in the garden put out shoots.
+枇杷晚翠，梧桐蚤凋。 | Loquat leaves stay green late in the year; the wutong tree withers early.
+陳根委翳，落葉飄颻。 | Old roots lie withered and dark; fallen leaves drift and whirl.
+遊鵾獨運，凌摩絳霄。 | The roaming great bird flies alone and soars to brush the crimson sky.
+耽讀翫市，寓目囊箱。 | He loved reading so much he browsed the market stalls; all he looked at, he stored in mind.
+易輶攸畏，屬耳垣牆。 | Careless words are to be feared: there are ears against the walls.
+具膳餐飯，適口充腸。 | Prepare meals and eat your rice: let it suit the mouth and fill the belly.
+飽飫烹宰，飢厭糟糠。 | When full, one tires of rich cooked meats; when hungry, one is content with husks.
+親戚故舊，老少異糧。 | For relatives and old friends, serve different food to old and young.
+妾御績紡，侍巾帷房。 | Women of the house spin and weave, and attend with towels in the inner rooms.
+紈扇圓絜，銀燭煒煌。 | Silk fans are round and clean; silver candles burn bright.
+晝眠夕寐，藍筍象床。 | Nap by day and sleep by night on mats of blue bamboo and ivory beds.
+絃歌酒讌，接杯舉觴。 | Strings and song at the wine feast; cups are passed and goblets raised.
+矯手頓足，悅豫且康。 | Hands lifted, feet stamping: happy and well.
+嫡後嗣續，祭祀烝嘗。 | Heirs continue the line, and offer the seasonal sacrifices.
+稽顙再拜，悚懼恐惶。 | Touch the forehead to the ground and bow twice, in awe and reverence.
+牋牒簡要，顧答審詳。 | Let letters be brief and to the point; let answers be careful and complete.
+骸垢想浴，執熱願涼。 | When the body is dirty one longs to bathe; holding something hot, one wishes for coolness.
+驢騾犢特，駭躍超驤。 | Donkeys, mules, calves and bulls start, leap and gallop.
+誅斬賊盜，捕獲叛亡。 | Punish bandits and thieves; capture rebels and fugitives.
+布射遼丸，嵇琴阮嘯。 | Lü Bu's archery, Xiong Yiliao's juggled balls, Ji Kang's zither, Ruan Ji's whistling;
+恬筆倫紙，鈞巧任釣。 | Meng Tian's brush, Cai Lun's paper, Ma Jun's devices, Master Ren's fishing:
+釋紛利俗，並皆佳妙。 | they resolved troubles and served the people; all were excellent.
+毛施淑姿，工顰妍笑。 | Mao Qiang and Xi Shi, so graceful: lovely even in a frown, radiant in a smile.
+年矢每催，曦暉朗曜。 | The years fly like arrows, always pressing; the sun shines bright.
+璇璣懸斡，晦魄環照。 | The starry sphere hangs and turns; the moon darkens, then shines again in its round.
+指薪修祜，永綏吉劭。 | Like fire passed along the firewood, cultivate blessings; have lasting peace and good fortune.
+矩步引領，俯仰廊廟。 | Walk with measured step, head held high; look down and up as if in the halls of state.
+束帶矜莊，徘徊瞻眺。 | Girdle tied, dignified and grave; pace to and fro and gaze into the distance.
+孤陋寡聞，愚蒙等誚。 | Alone and little-learned, I am as open to ridicule as any fool.
+謂語助者，焉哉乎也。 | As for the grammatical particles, they are: yan, zai, hu, ye.
+# xinjing | calligraphy | 般若波羅蜜多心經 | The Heart Sutra | 玄奘譯 | tr. Xuanzang | Tang | 般若波羅蜜多心經_(玄奘) | 260 characters plus the title, and the text most often copied by hand as a meditation (抄經). Usually written in small regular script.
+觀自在菩薩， | The Bodhisattva Avalokiteshvara,
+行深般若波羅蜜多時， | while practising the deep perfection of wisdom,
+照見五蘊皆空， | saw clearly that all five aggregates are empty,
+度一切苦厄。 | and so passed beyond all suffering.
+舍利子， | Shariputra,
+色不異空，空不異色； | form is not different from emptiness; emptiness is not different from form.
+色即是空，空即是色。 | Form is emptiness; emptiness is form.
+受想行識，亦復如是。 | Feeling, perception, formations and consciousness are also like this.
+舍利子，是諸法空相， | Shariputra, all things are marked by emptiness:
+不生不滅，不垢不淨，不增不減。 | not arising, not ceasing; not stained, not pure; not increasing, not decreasing.
+是故空中無色， | Therefore in emptiness there is no form,
+無受想行識； | no feeling, perception, formations or consciousness;
+無眼耳鼻舌身意； | no eye, ear, nose, tongue, body or mind;
+無色聲香味觸法； | no sight, sound, smell, taste, touch or object of mind;
+無眼界，乃至無意識界； | no realm of sight, and so on to no realm of mind consciousness;
+無無明，亦無無明盡， | no ignorance and no end of ignorance,
+乃至無老死，亦無老死盡； | and so on to no old age and death, and no end of old age and death;
+無苦集滅道； | no suffering, origin, cessation or path;
+無智亦無得。 | no wisdom and no attainment.
+以無所得故， | Because there is nothing to attain,
+菩提薩埵，依般若波羅蜜多故， | the bodhisattva relies on the perfection of wisdom,
+心無罣礙； | and the mind is without hindrance.
+無罣礙故，無有恐怖， | Without hindrance there is no fear;
+遠離顛倒夢想，究竟涅槃。 | far from upside-down dreams and illusions, nirvana is reached.
+三世諸佛， | All buddhas of past, present and future
+依般若波羅蜜多故， | rely on the perfection of wisdom
+得阿耨多羅三藐三菩提。 | and attain supreme, perfect enlightenment.
+故知般若波羅蜜多， | Know therefore that the perfection of wisdom
+是大神咒，是大明咒， | is the great sacred mantra, the great bright mantra,
+是無上咒，是無等等咒， | the unsurpassed mantra, the unequalled mantra,
+能除一切苦，真實不虛。 | which can remove all suffering; it is true, not false.
+故說般若波羅蜜多咒， | So proclaim the mantra of the perfection of wisdom;
+即說咒曰： | proclaim it thus:
+揭諦揭諦，波羅揭諦， | Gate, gate, paragate – gone, gone, gone beyond,
+波羅僧揭諦，菩提薩婆訶。 | parasamgate, bodhi svaha – gone completely beyond; awakening, hail!
+# sanzijing | classics | 三字經（節錄） | Three Character Classic (opening) | 王應麟（傳） | attr. Wang Yinglin | Song | 新刊三字經,三字經釋句,三字經易解 | Excerpt. For centuries a child's first reader.
+人之初，性本善。 | People at birth are by nature good.
+性相近，習相遠。 | Their natures are alike; their habits set them apart.
+苟不教，性乃遷。 | Without teaching, that nature will drift.
+教之道，貴以專。 | The way of teaching is to value focus.
+昔孟母，擇鄰處。 | Long ago, Mencius' mother chose her neighbourhood with care;
+子不學，斷機杼。 | when her son would not study, she cut the cloth on her loom.
+竇燕山，有義方。 | Dou of Yanshan had the right method:
+教五子，名俱揚。 | he taught five sons, and all became famous.
+養不教，父之過。 | To raise without teaching is the father's fault;
+教不嚴，師之惰。 | to teach without strictness is the teacher's laziness.
+子不學，非所宜。 | For a child not to study is not right;
+幼不學，老何為。 | if you do not learn when young, what will you do when old?
+玉不琢，不成器。 | Jade uncut does not become a vessel;
+人不學，不知義。 | a person untaught does not know what is right.
+# lunyu | classics | 論語選 | Selections from the Analects | 孔子 | Confucius | Spring and Autumn | 論語/學而第一,論語/為政第二,論語/里仁第四,論語/雍也第六,論語/述而第七,論語/子罕第九,論語/衛靈公第十五 | Short sayings that fit a single sheet.
+學而時習之，不亦說乎？ | To learn and then practise it in due time: is that not a pleasure? (1.1)
+有朋自遠方來，不亦樂乎？ | To have friends come from afar: is that not a joy? (1.1)
+溫故而知新，可以為師矣。 | Review the old and learn the new, and you can be a teacher. (2.11)
+學而不思則罔，思而不學則殆。 | Learning without thinking is bewildering; thinking without learning is dangerous. (2.15)
+知之為知之，不知為不知，是知也。 | To know what you know, and know what you do not know: that is knowledge. (2.17)
+見賢思齊焉，見不賢而內自省也。 | When you meet the worthy, think of equalling them; when you meet the unworthy, look within yourself. (4.17)
+德不孤，必有鄰。 | Virtue is never alone; it is sure to have neighbours. (4.25)
+知之者不如好之者，好之者不如樂之者。 | To know it is not as good as to love it; to love it is not as good as to delight in it. (6.20)
+三人行，必有我師焉。 | When three people walk together, one is sure to be my teacher. (7.22)
+歲寒，然後知松柏之後彫也。 | Only when the year turns cold do we see that pine and cypress are the last to fade. (9.28)
+己所不欲，勿施於人。 | Do not do to others what you do not want for yourself. (15.24)
+# daodejing1 | classics | 道德經・第一章 | Tao Te Ching, Chapter 1 | 老子 | Laozi | Warring States | 道德經_(王弼本) | Received (Wang Bi) text.
+道可道，非常道； | The way that can be told is not the constant Way;
+名可名，非常名。 | the name that can be named is not the constant Name.
+無名天地之始， | Nameless, it is the beginning of heaven and earth;
+有名萬物之母。 | named, it is the mother of all things.
+故常無欲，以觀其妙； | So, ever without desire, one sees its mystery;
+常有欲，以觀其徼。 | ever with desire, one sees its outer edge.
+此兩者，同出而異名， | These two come forth together but differ in name;
+同謂之玄。 | together they are called the dark.
+玄之又玄，衆妙之門。 | Darker than dark: the gate of all mysteries.
+# daodejing8 | classics | 道德經・第八章 | Tao Te Ching, Chapter 8 | 老子 | Laozi | Warring States | 道德經_(王弼本) | Source of the motto 上善若水.
+上善若水。 | The highest goodness is like water.
+水善利萬物而不爭， | Water benefits all things and does not compete;
+處衆人之所惡，故幾於道。 | it settles in places everyone dislikes, and so is close to the Way.
+居善地，心善淵， | In dwelling, goodness is in the place; in the heart, in depth;
+與善仁，言善信， | in giving, in kindness; in speech, in trust;
+正善治，事善能，動善時。 | in governing, in order; in work, in ability; in action, in timing.
+夫唯不爭，故無尤。 | Because it does not compete, it is free of blame.
+# daxue | classics | 大學（首章） | The Great Learning (opening) | | from the Book of Rites | Warring States – Han | 大學章句_(底本不詳) | Excerpt.
+大學之道，在明明德， | The way of great learning lies in making bright virtue shine,
+在親民，在止於至善。 | in loving the people, and in resting only in the highest good.
+知止而后有定， | Know where to rest, and you have direction;
+定而后能靜， | with direction you can be calm;
+靜而后能安， | calm, you can be at peace;
+安而后能慮， | at peace, you can reflect;
+慮而后能得。 | reflecting, you can attain.
+物有本末，事有終始， | Things have roots and branches; affairs have ends and beginnings.
+知所先後，則近道矣。 | To know what comes first and last is to be near the Way.
+# loushi | prose | 陋室銘 | Inscription on a Humble Room | 劉禹錫 | Liu Yuxi | Tang | 陋室銘 | Short enough to write whole on one sheet; a favourite for scrolls.
+山不在高，有仙則名。 | A mountain need not be high: with an immortal it is famous.
+水不在深，有龍則靈。 | Water need not be deep: with a dragon it has magic.
+斯是陋室，惟吾德馨。 | This is a humble room, but my virtue makes it fragrant.
+苔痕上階綠，草色入簾青。 | Moss climbs the steps in green; the colour of grass comes in through the blind.
+談笑有鴻儒，往來無白丁。 | I talk and laugh with great scholars; no ignorant men come and go.
+可以調素琴，閱金經。 | Here I can play the plain zither and read the golden sutra.
+無絲竹之亂耳，無案牘之勞形。 | No strings and pipes to trouble the ear, no official papers to weary the body.
+南陽諸葛廬，西蜀子雲亭。 | Like Zhuge's cottage in Nanyang, or Ziyun's pavilion in western Shu.
+孔子云：何陋之有？ | As Confucius said: "What is humble about it?"
+# ailian | prose | 愛蓮說 | On Loving the Lotus | 周敦頤 | Zhou Dunyi | Song | 愛蓮說 | 
+水陸草木之花，可愛者甚蕃。 | Of the flowers of water and land, there are very many to love.
+晉陶淵明獨愛菊； | Tao Yuanming of Jin loved only the chrysanthemum;
+自李唐來，世人盛愛牡丹； | since the Tang, people have greatly loved the peony.
+予獨愛蓮之出淤泥而不染， | I alone love the lotus, which rises from the mud unstained,
+濯清漣而不妖， | is washed by clear ripples yet not showy,
+中通外直，不蔓不枝， | hollow within and straight without, with no tendrils and no branches;
+香遠益清，亭亭淨植， | its fragrance is purer from afar; it stands tall, upright and clean,
+可遠觀而不可褻玩焉。 | to be viewed from a distance, but not toyed with.
+予謂菊，花之隱逸者也； | I say the chrysanthemum is the hermit among flowers;
+牡丹，花之富貴者也； | the peony, the rich and noble one;
+蓮，花之君子者也。 | the lotus, the true gentleman.
+噫！菊之愛，陶後鮮有聞； | Ah! Since Tao, love of the chrysanthemum is seldom heard of.
+蓮之愛，同予者何人； | Love of the lotus: who shares it with me?
+牡丹之愛，宜乎衆矣。 | Love of the peony: naturally, that is most people.
+# chibi | prose | 前赤壁賦（節錄） | First Ode on the Red Cliff (opening) | 蘇軾 | Su Shi | Song | 前赤壁賦 | Excerpt. Su Shi's own handwritten copy survives in the National Palace Museum, Taipei.
+壬戌之秋，七月既望， | In the autumn of the year renxu, just past the full moon of the seventh month,
+蘇子與客泛舟，遊於赤壁之下。 | I, Su, went boating with guests beneath the Red Cliff.
+清風徐來，水波不興。 | A clear breeze came gently; the water raised no waves.
+舉酒屬客，誦明月之詩，歌窈窕之章。 | I raised my wine to my guests, and we recited the poem of the bright moon and sang the verse of the graceful lady.
+少焉，月出於東山之上，徘徊於斗牛之間。 | Before long the moon rose over the eastern hills and lingered between the Dipper and the Ox.
+白露橫江，水光接天。 | White mist lay across the river; the light on the water met the sky.
+縱一葦之所如，凌萬頃之茫然。 | We let our reed of a boat go where it would, over the boundless expanse.
+浩浩乎如馮虛御風，而不知其所止； | Vast, as if riding the wind through the void, not knowing where we would stop;
+飄飄乎如遺世獨立，羽化而登仙。 | floating, as if we had left the world to stand alone, grown wings and become immortals.

@@ -1,0 +1,25 @@
+書法 Calligraphy Practice – credits and licences
+
+The app's own code is under the MIT licence. The fonts and data below keep their own licences.
+
+FONTS (public/fonts)
+kai    楷書  莫大毛筆字體 Bakudai Medium, based on 衡山毛筆フォント. SIL Open Font License 1.1 (licenses/OFL-bakudai.txt).
+             https://github.com/max32002/bakudaifont – original file, unchanged.
+yan    顏楷  HanWangYanKai (wt064) by Dr. Hann-Tzong Wang 王漢宗, 2002-2004. GNU GPL v2 or later (licenses/gpl-2.0-wangfonts.txt).
+             Original TrueType source: https://code.google.com/archive/p/wangfonts/ – repackaged as WOFF2.
+xing   行書  衡山毛筆フォント行書 by 青柳衡山 Kouzan Aoyagi. Public domain. https://opentype.jp/kouzangyousho.htm
+cao    草書  衡山毛筆フォント草書 by 青柳衡山 Kouzan Aoyagi. Public domain. https://opentype.jp/kouzansousho.htm
+             Both repackaged as WOFF2; some missing Traditional forms point to the font's own variant glyph.
+ming   草韻  "Shufa Ming Cursive": a subset of 韻草 by Lingdong Huang, from the Ming dictionary 草韻辨體.
+             SIL Open Font License 1.1 (licenses/OFL-rhyme-grass.txt). https://github.com/LingDong-/rhyme-grass-font
+li     隸書  青柳隷書しも, free to use and redistribute at no charge (licenses/aoyagi-reisho-simo/).
+             https://opentype.jp/aoyagireisho.htm – repackaged as WOFF2 with variant mappings as above.
+zhuan  篆書  崇羲篆體: written by 王心怡, with 季旭昇, 謝清俊 and 莊德明. CC BY-ND 3.0 TW or later.
+             https://xiaoxue.iis.sinica.edu.tw/chongxi/ – glyphs unchanged, compressed to WOFF2 for the web.
+
+DATA (public/data)
+Dictionary words and readings: CC-CEDICT, https://cc-cedict.org – CC BY-SA 4.0, reformatted. chars.json and words.txt are under the same licence.
+Character origins and radicals: Make Me a Hanzi dictionary.txt – LGPL v3 or later (licenses/lgpl-3.0.txt). https://github.com/skishore/makemeahanzi
+Stroke order: Make Me a Hanzi graphics.txt, derived from Arphic PL KaitiM and UKai – Arphic Public License (licenses/ARPHIC-PUBLIC-LICENSE.txt).
+Character variants: OpenCC (Apache 2.0), https://github.com/BYVoid/OpenCC
+Texts: public domain, each phrase checked against Chinese Wikisource (scripts/verify-sources.mjs). English translations were written for this app.

@@ -1,0 +1,2 @@
+{ "name": "書法 Calligraphy Practice", "short_name": "書法", "id": "/shufa/", "start_url": "/shufa/", "scope": "/shufa/", "display": "fullscreen", "display_override": ["fullscreen", "standalone"], "background_color": "#2c3835", "theme_color": "#2c3835",
+  "icons": [{ "src": "icon-192.png", "sizes": "192x192", "type": "image/png" }, { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }, { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }] }
