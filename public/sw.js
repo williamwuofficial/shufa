@@ -23,9 +23,9 @@ self.addEventListener('fetch', (e) => {
 });
 self.addEventListener('message', (e) => { // drop files from older builds and data versions
   if (e.data?.type !== 'tidy') return;
-  const keep = new Set(e.data.keep), v = String(e.data.v);
+  const keep = new Set(e.data.keep), v = String(e.data.v), data = e.data.data && new Set(e.data.data);
   e.waitUntil((async () => {
     const a = await caches.open(APP); for (const k of await a.keys()) if (new URL(k.url).pathname.includes('/assets/') && !keep.has(k.url)) await a.delete(k);
-    const d = await caches.open(DATA); for (const k of await d.keys()) if (new URL(k.url).searchParams.get('v') !== v) await d.delete(k);
+    const d = await caches.open(DATA); for (const k of await d.keys()) if (data ? !data.has(k.url) : new URL(k.url).searchParams.get('v') !== v) await d.delete(k);
   })());
 });

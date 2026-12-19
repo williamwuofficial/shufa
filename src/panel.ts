@@ -2,6 +2,11 @@ import * as D from './data';
 import type { FaceId, Text } from './types';
 import { isHan } from './types';
 import { h } from './main';
+import { settings } from './store';
+import { zhuyin } from './zhuyin';
+
+/** A reading the way the user wants to see it. */
+const say = (py: string) => (settings.reading === 'pinyin' ? py : settings.reading === 'zhuyin' ? zhuyin(py) : `${py} ${zhuyin(py)}`);
 
 export interface View { text: Text; line: number; lineStart: number; index: number; ch: string; py: string; face: FaceId; pinyin: string[]; go: (i: number) => void }
 let turn = 0;
@@ -10,7 +15,7 @@ export async function renderPanel(root: HTMLElement, v: View) {
   let i = v.lineStart; const line = h('div', { class: 'line', lang: 'zh-Hant' });
   for (const c of raw) {
     if (!isHan(c)) { if (c.trim()) line.append(h('span', {}, c)); continue; }
-    const n = i++; line.append(h('button', { 'aria-current': n === v.index && 'true', onclick: () => v.go(n) }, h('small', {}, v.pinyin[n] ?? ''), h('b', {}, c)));
+    const n = i++; line.append(h('button', { 'aria-current': n === v.index && 'true', onclick: () => v.go(n) }, ...(settings.reading === 'both' ? [h('small', {}, v.pinyin[n] ?? '')] : []), h('small', { class: settings.reading !== 'pinyin' && 'zy' }, settings.reading === 'pinyin' ? v.pinyin[n] ?? '' : zhuyin(v.pinyin[n] ?? '')), h('b', {}, c)));
   }
   const charBox = h('div'), words = h('div'), g = D.resolve(v.face, v.ch), name = D.faceInfo(v.face).zh;
   const ctx = [v.text.author && `${v.text.author} ${v.text.authorEn}`, v.text.era].filter(Boolean).join(', ');
@@ -24,24 +29,24 @@ export async function renderPanel(root: HTMLElement, v: View) {
   c.fillStyle = '#1b1a17'; D.drawGlyph(c, v.face, v.ch, 0, 0, 248, false);
   const own = info?.readings[0], rest = info?.readings.slice(1) ?? [];
   const charName = /^[A-ZĀÁǍÀĒÉĚÈŌÓǑÒ]/;
-  charBox.append(h('div', { class: 'char' }, pic, h('div', {}, h('div', { class: 'py' }, own?.[0] || v.py),
-    h('ul', { class: 'defs' }, h('li', {}, own ? tidy(own[1]) : 'No dictionary entry.'), ...rest.filter((r) => !charName.test(r[0]) && !(own && !own[1].startsWith('simplified') && r[1].startsWith('simplified form'))).slice(0, 3).map((r) => h('li', { class: 'more' }, `${r[0]}: ${tidy(r[1])}`))))));
+  charBox.append(h('div', { class: 'char' }, pic, h('div', {}, h('div', { class: 'py' }, say(own?.[0] || v.py)),
+    h('ul', { class: 'defs' }, h('li', {}, own ? tidy(own[1]) : 'No dictionary entry.'), ...rest.filter((r) => !charName.test(r[0]) && !(own && !own[1].startsWith('simplified') && r[1].startsWith('simplified form'))).slice(0, 3).map((r) => h('li', { class: 'more' }, `${say(r[0])}: ${tidy(r[1])}`))))));
   if (g.note === 'variant') charBox.append(h('p', { class: 'warn' }, `This ${name} model uses the variant form ${g.ch}.`));
   if (g.note === 'fallback') charBox.append(h('p', { class: 'warn' }, `${v.ch} is not in the ${name} model set, so the overlay shows 楷書.`));
   if (g.note === 'missing') charBox.append(h('p', { class: 'warn' }, `There is no model for ${v.ch}.`));
   if (info && (info.origin || info.radical)) charBox.append(h('h3', {}, 'How it is built'), h('p', { class: 'ctx' }, [info.origin, info.radical && `Radical: ${info.radical}.`].filter(Boolean).join(' ')));
   if (sd) charBox.append(h('h3', {}, 'Stroke order'), strokes(sd.d, sd.ch === v.ch ? '' : `Shown for the form ${sd.ch}. `, v.face));
   if (gl?.length) {
-    words.append(h('h3', {}, 'Word by word'), h('ul', { class: 'words' }, ...gl.map((w) => h('li', {}, h('b', { lang: 'zh-Hant' }, w.w), h('i', {}, [...w.w].length === 1 ? pinyinIn(raw, w.w, v) ?? w.py : w.py), tidy(w.en, 110)))));
+    words.append(h('h3', {}, 'Word by word'), h('ul', { class: 'words' }, ...gl.map((w) => h('li', {}, h('b', { lang: 'zh-Hant' }, w.w), h('i', {}, say([...w.w].length === 1 ? pinyinIn(raw, w.w, v) ?? w.py : w.py)), tidy(w.en, 110)))));
     if (!v.text.id.startsWith('my-')) words.append(h('p', { class: 'ctx' }, 'Dictionary meanings are modern. In older texts, trust the translation above.'));
-    else words.append(h('p', { class: 'ctx' }, 'Pinyin and meanings come from the dictionary automatically and can pick the wrong reading.'));
+    else words.append(h('p', { class: 'ctx' }, 'Readings and meanings come from the dictionary automatically and can pick the wrong reading.'));
   }
 }
 const pinyinIn = (raw: string, ch: string, v: View) => { const k = [...raw].filter(isHan).indexOf(ch); return k < 0 ? undefined : v.pinyin[v.lineStart + k]; };
 function tidy(s: string, max = 170) {
   const parts = s.split('; ').filter((x) => !/^(CL:|classifier for |also pr\.|Taiwan pr\.|see )/.test(x)); let out = '';
   for (const p of parts.length ? parts : s.split('; ')) { if (out && out.length + p.length > max) break; out += (out ? '; ' : '') + p; }
-  return out;
+  return settings.reading === 'pinyin' ? out : out.replace(/\[([^\]]+)\]/g, (_, p: string) => `[${say(p)}]`);
 }
 
 function strokes([paths, medians]: [string[], [number, number][][]], lead: string, face: FaceId) {

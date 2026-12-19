@@ -97,7 +97,7 @@ function panel(soon = false) {
   // Wait until the hand rests, so looking things up never competes with the ink.
   panelT = window.setTimeout(() => {
     if (!settings.panel) return;
-    const i = at(), key = `${sheetId}|${i}`; if (key === panelKey) return; panelKey = key;
+    const i = at(), key = `${sheetId}|${i}|${settings.reading}`; if (key === panelKey) return; panelKey = key;
     void renderPanel($('panel'), { text, line: lineOf[i], lineStart: lineOf.indexOf(lineOf[i]), index: i, ch: chars[i], py: pinyin[i], face: face(), pinyin, go: (n) => draw(n) });
   }, soon ? 350 : 0);
 }
@@ -140,7 +140,7 @@ function dialog(title: string, ...kids: (Node | false)[]) {
 }
 dlg.addEventListener('click', (e) => { if (e.target === dlg) dlg.close(); });
 
-const CATS: [string, string][] = [['basics', 'First strokes'], ['phrases', 'Blessings and mottos'], ['poems', 'Poems'], ['calligraphy', 'Copybook classics 碑帖名篇'], ['classics', 'Philosophy and primers'], ['prose', 'Prose']];
+const CATS: [string, string][] = [['basics', 'First strokes'], ['phrases', 'Blessings and mottos'], ['poems', 'Poems'], ['calligraphy', 'Copybook classics 碑帖名篇'], ['daoist', 'Daoist scriptures 道經'], ['classics', 'Philosophy and primers'], ['prose', 'Prose']];
 async function libraryDialog(filter = '') {
   const done = new Map<string, number>();
   for (const s of await S.all('sheets').catch(() => [])) if (s.face === face()) done.set(s.textId, Object.keys(s.cells).filter((k) => !k.includes('.')).length);
@@ -184,7 +184,7 @@ function ownDialog(edit?: Text) {
     await flush(); for (const s of await S.all('sheets')) if (s.textId === edit.id) await S.del('sheets', s.id);
     await S.del('texts', edit.id); custom = await S.all('texts'); dlg.close(); void openText('yong');
   } }, 'Delete text');
-  dialog(edit ? 'Edit my text' : 'Write my own text', h('p', {}, 'Paste or type any Chinese text. It stays on this device. You get pinyin and a word-by-word meaning from the built-in dictionary; a full translation is only available for the library texts.'), name, h('div', { class: 'row' }), area, h('div', { class: 'row' }, save, convert, remove || null));
+  dialog(edit ? 'Edit my text' : 'Write my own text', h('p', {}, 'Paste or type any Chinese text. It stays on this device. You get readings and a word-by-word meaning from the built-in dictionary; a full translation is only available for the library texts.'), name, h('div', { class: 'row' }), area, h('div', { class: 'row' }, save, convert, remove || null));
 }
 
 function faceDialog() {
@@ -250,6 +250,7 @@ function settingsDialog() {
     h('p', {}, h('small', {}, 'Hold the S Pen button while touching the paper to erase.')),
     h('h3', {}, 'Screen'),
     row('Writing hand', pick('hand', [['right', 'Right'], ['left', 'Left']], redraw), 'Tools and meanings go on the opposite side, clear of your palm.'),
+    row('Readings', pick('reading', [['pinyin', 'Pinyin'], ['zhuyin', '注音 Zhuyin'], ['both', 'Both']], redraw), 'Shown above each character and in the dictionary. Mainland standard readings; a few differ in Taiwan.'),
     row('Keep screen on', pick('awake', [[true, 'On'], [false, 'Off']], () => void stayAwake())),
     !!document.documentElement.requestFullscreen && row('Full screen', h('button', { onclick: () => { void (document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen()); } }, 'Switch full screen')),
     h('h3', {}, 'Offline'),
@@ -288,7 +289,7 @@ function keepForOffline() {
     const d = await caches.open(DATA_CACHE), a = await caches.open(APP_CACHE);
     for (const u of used) { const c = u.includes('?v=') ? d : u.includes('/assets/') ? a : null; if (c && !(await c.match(u))) await c.add(u).catch(() => {}); }
     const assets = [...document.querySelectorAll<HTMLElement>('script[src],link[rel=stylesheet]')].map((e) => (e as HTMLScriptElement).src || (e as HTMLLinkElement).href);
-    navigator.serviceWorker?.controller?.postMessage({ type: 'tidy', keep: assets, v: D.DATA_V });
+    navigator.serviceWorker?.controller?.postMessage({ type: 'tidy', keep: assets, v: D.DATA_V, data: D.allFiles().map((f) => new URL(D.url(f), location.href).href) });
   }, 2500);
 }
 let lock: WakeLockSentinel | null = null;

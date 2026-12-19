@@ -2,9 +2,10 @@ import type { FaceId, Text } from './types';
 import { isHan } from './types';
 
 const BASE = import.meta.env.BASE_URL;
-/** Bump when anything in public/data or public/fonts changes: files are cached for good. */
+/** Files in public/data and public/fonts are cached for good. When one changes, give it a new number in NEWER; DATA_V covers the rest. */
 export const DATA_V = 1;
-export const url = (p: string) => `${BASE}${p}?v=${DATA_V}`;
+const NEWER: Record<string, number> = { 'data/library.json': 2 };
+export const url = (p: string) => `${BASE}${p}?v=${NEWER[p] ?? DATA_V}`;
 async function json<T>(p: string): Promise<T> { const r = await fetch(url(p)); if (!r.ok) throw new Error(`${p}: ${r.status}`); return r.json(); }
 
 export interface FaceInfo { id: FaceId; zh: string; en: string; about: string }

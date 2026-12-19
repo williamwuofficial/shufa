@@ -412,24 +412,6 @@
 三人行，必有我師焉。 | When three people walk together, one is sure to be my teacher. (7.22)
 歲寒，然後知松柏之後彫也。 | Only when the year turns cold do we see that pine and cypress are the last to fade. (9.28)
 己所不欲，勿施於人。 | Do not do to others what you do not want for yourself. (15.24)
-# daodejing1 | classics | 道德經・第一章 | Tao Te Ching, Chapter 1 | 老子 | Laozi | Warring States | 道德經_(王弼本) | Received (Wang Bi) text.
-道可道，非常道； | The way that can be told is not the constant Way;
-名可名，非常名。 | the name that can be named is not the constant Name.
-無名天地之始， | Nameless, it is the beginning of heaven and earth;
-有名萬物之母。 | named, it is the mother of all things.
-故常無欲，以觀其妙； | So, ever without desire, one sees its mystery;
-常有欲，以觀其徼。 | ever with desire, one sees its outer edge.
-此兩者，同出而異名， | These two come forth together but differ in name;
-同謂之玄。 | together they are called the dark.
-玄之又玄，衆妙之門。 | Darker than dark: the gate of all mysteries.
-# daodejing8 | classics | 道德經・第八章 | Tao Te Ching, Chapter 8 | 老子 | Laozi | Warring States | 道德經_(王弼本) | Source of the motto 上善若水.
-上善若水。 | The highest goodness is like water.
-水善利萬物而不爭， | Water benefits all things and does not compete;
-處衆人之所惡，故幾於道。 | it settles in places everyone dislikes, and so is close to the Way.
-居善地，心善淵， | In dwelling, goodness is in the place; in the heart, in depth;
-與善仁，言善信， | in giving, in kindness; in speech, in trust;
-正善治，事善能，動善時。 | in governing, in order; in work, in ability; in action, in timing.
-夫唯不爭，故無尤。 | Because it does not compete, it is free of blame.
 # daxue | classics | 大學（首章） | The Great Learning (opening) | | from the Book of Rites | Warring States – Han | 大學章句_(底本不詳) | Excerpt.
 大學之道，在明明德， | The way of great learning lies in making bright virtue shine,
 在親民，在止於至善。 | in loving the people, and in resting only in the highest good.
@@ -440,6 +422,264 @@
 慮而后能得。 | reflecting, you can attain.
 物有本末，事有終始， | Things have roots and branches; affairs have ends and beginnings.
 知所先後，則近道矣。 | To know what comes first and last is to be near the Way.
+# daodejing1 | daoist | 道德經・第一章 | Tao Te Ching, Chapter 1 | 老子 | Laozi | Warring States | 道德經_(王弼本) | Received (Wang Bi) text.
+道可道，非常道； | The way that can be told is not the constant Way;
+名可名，非常名。 | the name that can be named is not the constant Name.
+無名天地之始， | Nameless, it is the beginning of heaven and earth;
+有名萬物之母。 | named, it is the mother of all things.
+故常無欲，以觀其妙； | So, ever without desire, one sees its mystery;
+常有欲，以觀其徼。 | ever with desire, one sees its outer edge.
+此兩者，同出而異名， | These two come forth together but differ in name;
+同謂之玄。 | together they are called the dark.
+玄之又玄，衆妙之門。 | Darker than dark: the gate of all mysteries.
+# daodejing2 | daoist | 道德經・第二章 | Tao Te Ching, Chapter 2 | 老子 | Laozi | Warring States | 道德經_(王弼本) | Received (Wang Bi) text.
+天下皆知美之為美，斯惡已。 | When all the world knows beauty as beauty, there is already ugliness.
+皆知善之為善，斯不善已。 | When all know good as good, there is already the not-good.
+故有無相生，難易相成， | So being and non-being give birth to each other; hard and easy complete each other;
+長短相較，高下相傾， | long and short measure each other; high and low lean on each other;
+音聲相和，前後相隨。 | notes and voices harmonise with each other; before and after follow each other.
+是以聖人處無為之事，行不言之教； | Therefore the sage keeps to work done without forcing, and teaches without words.
+萬物作焉而不辭， | The ten thousand things arise and he does not turn from them;
+生而不有，為而不恃，功成而弗居。 | he gives life without owning, acts without relying on it, succeeds without claiming credit.
+夫唯弗居，是以不去。 | Just because he claims nothing, nothing is taken away.
+# daodejing6 | daoist | 道德經・第六章 | Tao Te Ching, Chapter 6 | 老子 | Laozi | Warring States | 道德經_(王弼本) | The shortest of the famous chapters: 25 characters.
+谷神不死，是謂玄牝。 | The spirit of the valley never dies. It is called the dark female.
+玄牝之門，是謂天地根。 | The gate of the dark female is called the root of heaven and earth.
+綿綿若存，用之不勤。 | Fine and unbroken, it seems to be there; use it, and it never runs out.
+# daodejing8 | daoist | 道德經・第八章 | Tao Te Ching, Chapter 8 | 老子 | Laozi | Warring States | 道德經_(王弼本) | Source of the motto 上善若水.
+上善若水。 | The highest goodness is like water.
+水善利萬物而不爭， | Water benefits all things and does not compete;
+處衆人之所惡，故幾於道。 | it settles in places everyone dislikes, and so is close to the Way.
+居善地，心善淵， | In dwelling, goodness is in the place; in the heart, in depth;
+與善仁，言善信， | in giving, in kindness; in speech, in trust;
+正善治，事善能，動善時。 | in governing, in order; in work, in ability; in action, in timing.
+夫唯不爭，故無尤。 | Because it does not compete, it is free of blame.
+# daodejing16 | daoist | 道德經・第十六章 | Tao Te Ching, Chapter 16 | 老子 | Laozi | Warring States | 道德經_(王弼本) | Received (Wang Bi) text. A key passage for Daoist meditation.
+致虛極，守靜篤。 | Reach the utmost emptiness; hold firmly to stillness.
+萬物並作，吾以觀復。 | The ten thousand things rise together, and I watch them return.
+夫物芸芸，各復歸其根。 | Things grow in profusion, and each goes back to its root.
+歸根曰靜，是謂復命。 | Going back to the root is called stillness; this is called returning to one's destiny.
+復命曰常，知常曰明。 | Returning to destiny is called the constant; knowing the constant is called insight.
+不知常，妄作凶。 | Not knowing the constant, one acts rashly and meets disaster.
+知常容，容乃公， | To know the constant is to be open to all; to be open is to be impartial;
+公乃全，全乃天， | impartial, then whole; whole, then one with heaven;
+天乃道，道乃久，沒身不殆。 | one with heaven, then with the Way; with the Way, then lasting. To the end of life there is no danger.
+# daodejing25 | daoist | 道德經・第二十五章 | Tao Te Ching, Chapter 25 | 老子 | Laozi | Warring States | 道德經_(王弼本) | Source of the phrase 道法自然.
+有物混成，先天地生。 | There was something formed in confusion, born before heaven and earth.
+寂兮寥兮，獨立而不改， | Silent and empty, it stands alone and does not change;
+周行而不殆，可以為天下母。 | it moves in cycles and never tires. It can be called the mother of the world.
+吾不知其名，字之曰道， | I do not know its name; I call it the Way.
+強為之名曰大。 | Forced to name it, I say "great".
+大曰逝，逝曰遠，遠曰反。 | Great means flowing on; flowing on means going far; going far means returning.
+故道大，天大，地大，王亦大。 | So the Way is great, heaven is great, earth is great, and the king is great too.
+域中有四大，而王居其一焉。 | Within the realm there are four that are great, and the king is one of them.
+人法地，地法天， | People follow earth, earth follows heaven,
+天法道，道法自然。 | heaven follows the Way, and the Way follows what is naturally so.
+# daodejing33 | daoist | 道德經・第三十三章 | Tao Te Ching, Chapter 33 | 老子 | Laozi | Warring States | 道德經_(王弼本) | Received (Wang Bi) text.
+知人者智，自知者明。 | Knowing others is cleverness; knowing yourself is insight.
+勝人者有力，自勝者強。 | Overcoming others takes force; overcoming yourself is strength.
+知足者富，強行者有志。 | To know what is enough is to be rich; to press on is to have will.
+不失其所者久， | Not to lose your place is to last;
+死而不亡者壽。 | to die but not perish is long life.
+# daodejing42 | daoist | 道德經・第四十二章（節錄） | Tao Te Ching, Chapter 42 (opening) | 老子 | Laozi | Warring States | 道德經_(王弼本) | Excerpt: the opening lines.
+道生一，一生二， | The Way gives birth to one; one gives birth to two;
+二生三，三生萬物。 | two gives birth to three; three gives birth to the ten thousand things.
+萬物負陰而抱陽， | The ten thousand things carry yin on their backs and hold yang in their arms,
+沖氣以為和。 | and blend these energies into harmony.
+# daodejing45 | daoist | 道德經・第四十五章 | Tao Te Ching, Chapter 45 | 老子 | Laozi | Warring States | 道德經_(王弼本) | Good for calligraphers: "great skill seems clumsy".
+大成若缺，其用不弊。 | Great perfection seems flawed, yet its use never wears out.
+大盈若沖，其用不窮。 | Great fullness seems empty, yet its use is never exhausted.
+大直若屈，大巧若拙，大辯若訥。 | Great straightness seems bent; great skill seems clumsy; great eloquence seems tongue-tied.
+躁勝寒，靜勝熱。 | Movement overcomes cold; stillness overcomes heat.
+清靜為天下正。 | Clear and still, one sets the world right.
+# daodejing64 | daoist | 道德經・第六十四章（節錄） | Tao Te Ching, Chapter 64 (excerpts) | 老子 | Laozi | Warring States | 道德經_(王弼本) | Excerpts. Source of "a journey of a thousand miles".
+為之於未有，治之於未亂。 | Act on things before they exist; put them in order before they are in disorder.
+合抱之木，生於毫末； | A tree as wide as your arms' reach grows from a tiny shoot;
+九層之臺，起於累土； | a terrace nine storeys high rises from a heap of earth;
+千里之行，始於足下。 | a journey of a thousand miles begins beneath your feet.
+慎終如始，則無敗事。 | Be as careful at the end as at the beginning, and nothing will be spoiled.
+# daodejing81 | daoist | 道德經・第八十一章 | Tao Te Ching, Chapter 81 | 老子 | Laozi | Warring States | 道德經_(王弼本) | The last chapter.
+信言不美，美言不信。 | True words are not beautiful; beautiful words are not true.
+善者不辯，辯者不善。 | The good do not argue; those who argue are not good.
+知者不博，博者不知。 | Those who know are not widely learned; the widely learned do not know.
+聖人不積， | The sage does not hoard.
+既以為人己愈有， | The more he does for others, the more he has;
+既以與人己愈多。 | the more he gives to others, the greater his plenty.
+天之道，利而不害； | The way of heaven is to benefit and not to harm;
+聖人之道，為而不爭。 | the way of the sage is to act and not to contend.
+# qingjing | daoist | 太上老君說常清靜經 | Scripture of Constant Clarity and Stillness | | attributed to Lord Lao | Tang or earlier | 太上老君說常清靜經 | One of the texts chanted daily in Daoist temples, and often copied by hand. The complete teaching, without the testimonials that close some editions.
+老君曰： | Lord Lao said:
+大道無形，生育天地； | The great Way has no form, yet it gives birth to heaven and earth;
+大道無情，運行日月； | the great Way has no feelings, yet it moves the sun and moon;
+大道無名，長養萬物； | the great Way has no name, yet it raises and feeds the ten thousand things.
+吾不知其名，強名曰道。 | I do not know its name; forced to name it, I call it the Way.
+夫道者：有清有濁，有動有靜； | The Way has the clear and the murky, movement and stillness.
+天清地濁，天動地靜； | Heaven is clear, earth murky; heaven moves, earth is still.
+男清女濁，男動女靜。 | The male is clear, the female murky; the male moves, the female is still.
+降本流末，而生萬物。 | Descending from the root and flowing to the branches, they give birth to the ten thousand things.
+清者濁之源，動者靜之基。 | The clear is the source of the murky; movement is the foundation of stillness.
+人能常清靜，天地悉皆歸。 | If people can be constantly clear and still, heaven and earth will all return to them.
+夫人神好清，而心擾之； | The human spirit loves clarity, but the mind disturbs it;
+人心好靜，而慾牽之。 | the human mind loves stillness, but desires drag at it.
+常能遣其慾而心自靜， | If you can always send desires away, the mind becomes still by itself;
+澄其心而神自清。 | let the mind settle, and the spirit becomes clear by itself.
+自然六慾不生，三毒消滅。 | Then the six desires naturally do not arise, and the three poisons melt away.
+所以不能者，為心未澄，慾未遣也。 | Those who cannot do this have not settled the mind or sent desires away.
+能遣之者，內觀其心，心無其心； | Those who can: looking within at the mind, they find no mind there;
+外觀其形，形無其形； | looking without at the body, they find no body there;
+遠觀其物，物無其物。 | looking far off at things, they find no things there.
+三者既悟，唯見於空。 | Once these three are understood, they see only emptiness.
+觀空亦空，空無所空； | They see that emptiness too is empty: emptiness with nothing to be emptied.
+所空既無，無無亦無； | With nothing left to empty, even "nothing" is nothing;
+無無既無，湛然常寂； | and when "nothing is nothing" is gone too, there is deep and constant quiet.
+寂無所寂，慾豈能生？ | When quiet has nothing left to quieten, how could desire arise?
+慾既不生，即是真靜。 | When desire no longer arises, this is true stillness.
+真常應物，真常得性； | In true constancy, respond to things; in true constancy, find your nature.
+常應常靜，常清靜矣。 | Always responding, always still: this is constant clarity and stillness.
+如此清靜，漸入真道； | Clear and still like this, you gradually enter the true Way.
+既入真道，名謂得道， | Having entered the true Way, you are said to have attained the Way.
+雖名得道，實無所得； | Though it is called attaining, in truth nothing is attained.
+為化眾生，名謂得道； | It is only called "attaining the Way" in order to transform living beings.
+能悟之者，可傳聖道。 | Whoever understands this can pass on the sacred Way.
+老君曰： | Lord Lao said:
+上士無爭，下士好爭； | The highest people do not contend; lesser people love to contend.
+上德不德，下德執德； | The highest virtue is not conscious of virtue; lesser virtue clings to virtue.
+執著之者，不名道德。 | Clinging cannot be called the Way and its virtue.
+眾生所以不得真道者，為有妄心。 | Living beings do not attain the true Way because they have deluded minds.
+既有妄心，即驚其神； | A deluded mind alarms the spirit;
+既驚其神，即著萬物； | an alarmed spirit attaches itself to the ten thousand things;
+既著萬物，即生貪求； | attachment to things gives rise to greed and seeking;
+既生貪求，即是煩惱； | and greed and seeking are themselves affliction.
+煩惱妄想，憂苦身心； | Affliction and deluded thoughts bring worry and pain to body and mind;
+便遭濁辱，流浪生死， | one then meets with muddiness and disgrace, drifting through life and death,
+常沉苦海，永失真道。 | forever sunk in the sea of suffering, forever losing the true Way.
+真常之道，悟者自得。 | The true and constant Way: those who understand it attain it for themselves.
+得悟道者，常清靜矣。 | Those who come to understand the Way are constantly clear and still.
+# xinyin | daoist | 高上玉皇心印經 | The Jade Emperor's Mind-Seal Scripture | | Daoist Canon | Date uncertain | 高上玉皇心印經 | A short classic of inner alchemy in four-character lines, chanted in the daily services of Daoist temples. Complete: 200 characters. Its images describe meditation, so translations vary.
+上藥三品，神與氣精。 | The finest medicine is of three kinds: spirit, breath and essence.
+恍恍惚惚，杳杳冥冥。 | Elusive, indistinct; deep and dark.
+存無守有，頃刻而成。 | Keep to non-being, hold to being, and in a moment it is accomplished.
+迴風混合，百日功靈。 | Let the returning wind blend them; in a hundred days the work takes effect.
+默朝上帝，一紀飛昇。 | Silently attend the Lord on High; in twelve years, rise in flight.
+知者易悟，昧者難行。 | Those who know awaken easily; the blind find it hard to practise.
+履踐天光，呼吸育清。 | Walk in the light of heaven; with each breath, nourish clarity.
+出玄入牝，若亡若存。 | Out through the dark, in through the female, as if gone, as if present.
+綿綿不絕，固蒂根深。 | Fine and unbroken, the stem is firm and the root is deep.
+人各有精，精合其神。 | Each person has essence; essence joins with spirit.
+神合其氣，氣合其真。 | Spirit joins with breath; breath joins with what is real.
+不得其真，皆是強名。 | Without finding what is real, these are all only forced names.
+神能入石，神能飛形。 | Spirit can enter stone; spirit can make the body fly.
+入水不溺，入火不焚。 | It enters water and does not drown; it enters fire and does not burn.
+神依形生，精依氣盈。 | Spirit depends on the body to live; essence depends on breath to be full.
+不凋不殘，松柏青青。 | Never withering, never failing, like the evergreen pine and cypress.
+三品一理，妙不可聽。 | The three kinds share one principle, too subtle to be heard.
+其聚則有，其散則零。 | Gathered, they exist; scattered, they are nothing.
+七竅相通，竅竅光明。 | The seven openings connect, and every opening shines.
+聖日聖月，照耀金庭。 | The holy sun and holy moon light up the golden court.
+一得永得，自然身輕。 | Attained once, attained for ever; the body naturally grows light.
+太和充溢，骨散寒瓊。 | Great harmony fills and overflows; the bones give off the chill of fine jade.
+得丹則靈，不得則傾。 | Gain the elixir and you are numinous; fail, and you fall.
+丹在身中，非白非青。 | The elixir is within the body, neither white nor green.
+誦之萬遍，妙理自明。 | Recite this ten thousand times, and its subtle principle becomes clear of itself.
+# yinfu | daoist | 黃帝陰符經 | The Yellow Emperor's Scripture of the Hidden Accord | | attributed to the Yellow Emperor | Tang or earlier | 黃帝陰符經 | Terse and obscure; commentators have argued over it for more than a thousand years, so take the translation as one reading of several. The complete Daoist Canon text, without its chapter headings.
+觀天之道，執天之行，盡矣。 | Observe the Way of heaven and hold to its workings: that is all there is to do.
+天有五賊，見之者昌。 | Heaven has five thieves; whoever sees them will flourish.
+五賊在心，施行於天。 | The five thieves are in the mind, and their workings are in heaven.
+宇宙在乎手，萬化生乎身。 | The universe lies in your hand; all transformations are born in your body.
+天性，人也；人心，機也。 | Heaven's nature is in people; the human mind is the trigger.
+立天之道，以定人也。 | The Way of heaven is set up to settle people.
+天發殺機，移星易宿； | When heaven sets off its killing force, stars and constellations shift;
+地發殺機，龍蛇起陸； | when earth sets off its killing force, dragons and snakes rise onto the land;
+人發殺機，天地反覆； | when people set off their killing force, heaven and earth are overturned;
+天人合發，萬變定基。 | when heaven and people act together, all change finds its foundation.
+性有巧拙，可以伏藏。 | Nature may be skilful or clumsy; either can be kept hidden.
+九竅之邪，在乎三要，可以動靜。 | What goes wrong in the nine openings lies with the three vital ones; they can move or be still.
+火生於木，禍發必剋； | Fire is born from wood, and when the disaster breaks out it destroys the wood;
+姦生於國，時動必潰； | treachery is born within the state, and when its time comes the state collapses.
+知之修練，謂之聖人。 | Whoever knows this and refines themselves is called a sage.
+天生天殺，道之理也。 | Heaven gives life and heaven kills: this is the principle of the Way.
+天地，萬物之盜； | Heaven and earth steal from the ten thousand things;
+萬物，人之盜； | the ten thousand things steal from people;
+人，萬物之盜。 | people steal from the ten thousand things.
+三盜既宜，三才既安。 | When the three thefts are in balance, heaven, earth and people are at peace.
+故曰：食其時，百骸理； | So it is said: eat at the right time, and the whole body is in order;
+動其機，萬化安。 | act at the right moment, and all transformations are at peace.
+人知其神而神，不知不神而所以神也。 | People know the marvellous as marvellous; they do not know how the unmarvellous comes to be marvellous.
+日月有數，大小有定。 | Sun and moon have their numbers; great and small have their fixed measure.
+聖功生焉，神明出焉。 | From this the sage's work is born, and spiritual insight comes forth.
+其盜機也，天下莫能見，莫能知。 | The trigger of this theft no one in the world can see, and no one can know.
+君子得之固躬，小人得之輕命。 | The noble person gains it and strengthens the self; the petty person gains it and throws life away.
+瞽者善聽，聾者善視。 | The blind hear well; the deaf see well.
+絕利一源，用師十倍； | Cut off gain and keep to one source, and it is worth ten times an army;
+三反晝夜，用師萬倍。 | turn back on yourself three times, day and night, and it is worth ten thousand times an army.
+心生於物，死於物，機在目。 | The mind is born through things and dies through things; the trigger is in the eyes.
+天之無恩而大恩生。 | Heaven shows no kindness, and from this great kindness is born.
+迅雷烈風，莫不蠢然。 | At sudden thunder and fierce wind, everything stirs.
+至樂性餘，至靜性廉。 | In utmost joy one's nature has plenty; in utmost stillness it is pure.
+天之至私，用之至公。 | Heaven seems utterly private, yet its working is utterly impartial.
+禽之制在炁。 | Control of a creature lies in its vital breath.
+生者死之根，死者生之根。 | Life is the root of death; death is the root of life.
+恩生於害，害生於恩。 | Kindness is born from harm; harm is born from kindness.
+愚人以天地文理聖，我以時物文理哲。 | The foolish find wisdom in the patterns of heaven and earth; I find it in the patterns of seasons and things.
+人以虞愚，我以不愚聖。 | Others take sages for fools by guesswork; I do not take them for fools.
+人以期其聖，我以不期其聖。 | Others expect something extraordinary of the sage; I do not.
+故以沉水入火，自取滅亡。 | So to plunge into water or walk into fire is to bring destruction on oneself.
+自然之道靜，故天地萬物生。 | The Way of what is naturally so is still; therefore heaven, earth and all things are born.
+天地之道寖，故陰陽勝。 | The way of heaven and earth works by slow soaking; therefore yin and yang prevail in turn.
+陰陽相推，而變化順矣。 | Yin and yang push each other on, and change runs smoothly.
+是故聖人知自然之道不可違，因而制之。 | So the sage knows that the natural Way cannot be defied, and works by following it.
+至靜之道，律曆所不能契。 | The Way of utmost stillness is beyond what pitch-pipes and calendars can match.
+爰有奇器，是生萬象。 | There is a wondrous vessel from which all images are born:
+八卦甲子，神機鬼藏。 | the eight trigrams and the sixty-year cycle, with spirit workings and ghostly secrets.
+陰陽相勝之術，昭昭乎進乎象矣。 | The art by which yin and yang overcome each other shines bright, and goes beyond all images.
+# huangting | daoist | 黃庭外景經（節錄） | Outer Scripture of the Yellow Court (opening) | | transmitted by Lord Lao | Han – Jin | 黃庭外景經 | Excerpt. A copy in small regular script attributed to Wang Xizhi (356) became a standard model for calligraphers, and legend says he wrote a Daoist text in exchange for a flock of geese. The places named are regions of the body used in meditation.
+太上閑居作七言， | The Most High, living at leisure, composed these seven-character lines
+解說身形及諸神。 | to explain the body and all its spirits.
+上有黃庭下關元， | Above is the Yellow Court; below, the Gate of Origin;
+後有幽闕前命門。 | behind are the Dark Towers; in front, the Gate of Life.
+呼吸廬間入丹田， | Breathe through the hut, down into the elixir field;
+玉池清水灌靈根。 | the clear water of the jade pool waters the spirit root.
+審能修之可長存。 | Whoever can truly practise this can long endure.
+黃庭中人衣朱衣， | The one in the Yellow Court wears scarlet robes;
+關門壯籥合兩扉。 | the gate is strongly locked, its two leaves closed.
+幽闕俠之高巍巍， | The Dark Towers flank it, standing tall and high;
+丹田之中精炁微。 | in the elixir field the vital essence is subtle.
+玉池清水上生肥， | The clear water of the jade pool rises and grows rich;
+靈根堅固老不衰。 | the spirit root stays firm, and age brings no decline.
+# ganying | daoist | 太上感應篇（節錄） | The Most High's Treatise on Action and Response (excerpts) | | attributed to the Most High | Song | 太上感應篇 | Excerpts: the opening, and the passage on good conduct. One of the most widely printed books in old China, because giving copies away counted as a good deed.
+太上曰：禍福無門，惟人自召； | The Most High says: fortune and misfortune have no gate of their own; people call them in.
+善惡之報，如影隨形。 | Good and evil are repaid as surely as a shadow follows its body.
+是道則進，非道則退。 | If it is the Way, go forward; if it is not the Way, step back.
+不履邪徑，不欺暗室； | Do not walk crooked paths; do not deceive even in a dark room.
+積德累功，慈心於物； | Build up virtue and merit; be kind-hearted to all creatures.
+忠孝友悌，正己化人； | Be loyal, devoted to parents, loving to brothers; correct yourself and so change others.
+矜孤恤寡，敬老懷幼； | Pity orphans and care for widows; respect the old and cherish the young.
+昆蟲草木，猶不可傷。 | Even insects, grass and trees should not be harmed.
+宜憫人之凶，樂人之善； | Grieve at others' misfortune and delight in their goodness.
+濟人之急，救人之危。 | Help people in need; rescue people in danger.
+見人之得，如己之得； | See others' gain as if it were your own gain;
+見人之失，如己之失。 | see others' loss as if it were your own loss.
+不彰人短，不炫己長； | Do not expose others' faults; do not show off your own strengths.
+遏惡揚善，推多取少。 | Stop what is evil and make known what is good; give away much and take little.
+受辱不怨，受寵若驚。 | Bear insult without resentment; receive favour as if startled.
+施恩不求報，與人不追悔。 | Do kindness without seeking return; give to others without regret.
+# mengdie | daoist | 莊周夢蝶 | Zhuangzi's Butterfly Dream | 莊子 | Zhuangzi | Warring States | 莊子/齊物論 | The close of "On the Equality of Things", chapter 2 of the Zhuangzi.
+昔者莊周夢為胡蝶， | Once Zhuang Zhou dreamed he was a butterfly,
+栩栩然胡蝶也， | a butterfly fluttering happily about,
+自喻適志與，不知周也。 | delighted with himself and doing as he pleased. He knew nothing of Zhou.
+俄然覺，則蘧蘧然周也。 | Suddenly he woke, and there he was, solidly Zhou.
+不知周之夢為胡蝶與， | He did not know: was it Zhou who had dreamed he was a butterfly,
+胡蝶之夢為周與？ | or a butterfly dreaming it was Zhou?
+周與胡蝶，則必有分矣， | Between Zhou and a butterfly there must be some distinction.
+此之謂物化。 | This is called the transformation of things.
+# xiaoyao | daoist | 逍遙遊（節錄） | Free and Easy Wandering (opening) | 莊子 | Zhuangzi | Warring States | 莊子/逍遙遊 | Excerpt: the opening of the Zhuangzi.
+北冥有魚，其名為鯤。 | In the northern darkness there is a fish whose name is Kun.
+鯤之大，不知其幾千里也， | Kun is so large that no one knows how many thousand miles he measures.
+化而為鳥，其名為鵬。 | He changes and becomes a bird whose name is Peng.
+鵬之背，不知其幾千里也， | Peng's back: no one knows how many thousand miles across.
+怒而飛，其翼若垂天之雲。 | When he rouses himself and flies, his wings are like clouds hung across the sky.
+是鳥也，海運，則將徙於南冥。 | When the sea begins to move, this bird sets off for the southern darkness.
+南冥者，天池也。 | The southern darkness is the Lake of Heaven.
 # loushi | prose | 陋室銘 | Inscription on a Humble Room | 劉禹錫 | Liu Yuxi | Tang | 陋室銘 | Short enough to write whole on one sheet; a favourite for scrolls.
 山不在高，有仙則名。 | A mountain need not be high: with an immortal it is famous.
 水不在深，有龍則靈。 | Water need not be deep: with a dragon it has magic.

@@ -6,6 +6,7 @@ import { hits, spread } from '../src/brush';
 import { decodeCoverage, segment, splitLines } from '../src/data';
 import { cellAt, hitCell, layout, pieceRows } from '../src/layout';
 import { hanOf } from '../src/types';
+import { zhuyin } from '../src/zhuyin';
 
 describe('library', () => {
   it('has one pinyin syllable per character and a translation for every line', () => {
@@ -26,6 +27,16 @@ describe('styles', () => {
   it('decodes coverage to the counted number of characters', () => { for (const [id, f] of Object.entries(faces)) expect(decodeCoverage(f.cov).size, id).toBe(f.count); });
   it('regular script covers the library except one rare surname', () => {
     const kai = decodeCoverage(faces.kai.cov), miss = new Set(library.flatMap((t) => t.lines.flatMap((l) => hanOf(l[0] as string))).filter((c) => !kai.has(c.codePointAt(0)!))); expect([...miss]).toEqual(['嵇']);
+  });
+});
+describe('zhuyin', () => {
+  it('converts the awkward syllables', () => {
+    const t: Record<string, string> = { zhī: 'ㄓ', shì: 'ㄕˋ', rì: 'ㄖˋ', sì: 'ㄙˋ', yī: 'ㄧ', wǔ: 'ㄨˇ', yú: 'ㄩˊ', yuè: 'ㄩㄝˋ', yuán: 'ㄩㄢˊ', yún: 'ㄩㄣˊ', yǒng: 'ㄩㄥˇ', xiōng: 'ㄒㄩㄥ', yǒu: 'ㄧㄡˇ', jiǔ: 'ㄐㄧㄡˇ', yìng: 'ㄧㄥˋ', xuán: 'ㄒㄩㄢˊ', jūn: 'ㄐㄩㄣ', nǚ: 'ㄋㄩˇ', lüè: 'ㄌㄩㄝˋ', lǜ: 'ㄌㄩˋ', wēng: 'ㄨㄥ', wèi: 'ㄨㄟˋ', guī: 'ㄍㄨㄟ', hūn: 'ㄏㄨㄣ', zhuàng: 'ㄓㄨㄤˋ', dào: 'ㄉㄠˋ', bō: 'ㄅㄛ', ér: 'ㄦˊ', è: 'ㄜˋ', yě: 'ㄧㄝˇ', yán: 'ㄧㄢˊ', de: '˙ㄉㄜ', 'Lǎo zǐ': 'ㄌㄠˇ ㄗˇ', '–': '–' };
+    for (const [p, z] of Object.entries(t)) expect(zhuyin(p), p).toBe(z);
+  });
+  it('converts every reading in the library', () => { for (const t of library) for (const l of t.lines) expect(zhuyin(l[1] as string), l[0]).toMatch(/^[ㄅ-ㄩˊˇˋ˙ ]+$/); });
+  it('converts every dictionary reading except interjections (hng), unknowns (xx) and unit characters (兙 shíkè)', () => {
+    const odd = new Set(Object.values(chars as unknown as Record<string, [[string, string][]]>).flatMap((c) => c[0].map((r) => r[0])).filter((p) => /[a-zü]/i.test(zhuyin(p)))); expect([...odd].filter((p) => !/..(kè|wǎ|mǐ)$/.test(p) && !/^(h?[mn]+g?|xx)$/i.test(p.normalize('NFD').replace(/\p{M}/gu, '')))).toEqual([]);
   });
 });
 describe('layout', () => {
