@@ -89,7 +89,7 @@ function refresh() {
   for (const b of $('overlay').children) b.setAttribute('aria-checked', String((b as HTMLElement).dataset.v === settings.overlay));
   for (const b of $('rows').children) b.setAttribute('aria-checked', String(+(b as HTMLElement).dataset.v! === settings.rows));
   $('strength-row').hidden = settings.overlay === 'none' || settings.overlay === 'beside';
-  $('main').classList.toggle('no-panel', !settings.panel); $('main').classList.toggle('flip', settings.panelSide === 'left'); $('toggle-panel').setAttribute('aria-pressed', String(settings.panel));
+  $('main').classList.toggle('no-panel', !settings.panel); $('main').classList.toggle('flip', settings.hand === 'left'); $('toggle-panel').setAttribute('aria-pressed', String(settings.panel));
 }
 let panelT = 0, panelKey = '';
 function panel(soon = false) {
@@ -246,9 +246,10 @@ function settingsDialog() {
     row('Pressure', feel, 'Right: thick strokes need less force. Left: press harder.'),
     row('Dry brush 飛白', pick('dry', [[true, 'On'], [false, 'Off']], none), 'Fast strokes break up, as when ink runs low. Applies to new strokes.'),
     row('Fingers on the paper', pick('fingers', [['auto', 'Until a pen is used'], ['never', 'Ignore'], ['always', 'Write']], none), 'Ignoring touch lets you rest your hand on the screen.'),
+    row('Fastest ink (test)', pick('fastInk', [[true, 'On'], [false, 'Off']], () => { void flush().then(() => location.reload()); }), 'Less lag on some tablets. Turn it off if the paper goes black or flickers. Reloads the app.'),
     h('p', {}, h('small', {}, 'Hold the S Pen button while touching the paper to erase.')),
     h('h3', {}, 'Screen'),
-    row('Tools on the', pick('panelSide', [['right', 'Left'], ['left', 'Right']], redraw), 'Choose the side your writing hand does not cover.'),
+    row('Writing hand', pick('hand', [['right', 'Right'], ['left', 'Left']], redraw), 'Tools and meanings go on the opposite side, clear of your palm.'),
     row('Keep screen on', pick('awake', [[true, 'On'], [false, 'Off']], () => void stayAwake())),
     !!document.documentElement.requestFullscreen && row('Full screen', h('button', { onclick: () => { void (document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen()); } }, 'Switch full screen')),
     h('h3', {}, 'Offline'),

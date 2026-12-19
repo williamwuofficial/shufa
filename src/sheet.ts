@@ -16,17 +16,26 @@ export class Sheet {
   private face: FaceId = 'kai'; private comparing = false;
   private c: Record<'paper' | 'model' | 'ink' | 'live', HTMLCanvasElement>; private x: Record<string, CanvasRenderingContext2D> = {};
   private undoStack: Edit[] = []; private redoStack: Edit[] = [];
-  private active: { id: number; type: string; slot: number; s: Stroke; b: StrokePainter; last: number; ox: number; oy: number; speed: number; lx: number; ly: number } | null = null;
+  private active: { id: number; type: string; slot: number; s: Stroke; b: StrokePainter; last: number; ox: number; oy: number; speed: number; lx: number; ly: number; vx: number; vy: number; raw: boolean } | null = null;
   private rub: { id: number; edit: Edit } | null = null;
+  // Live ink: settled ink collects on `wet`; each frame copies only the changed area to `live` and adds a tail up to the pen.
+  private wet = document.createElement('canvas'); private base = document.createElement('canvas'); private fast = settings.fastInk;
+  private dirty: [number, number, number, number] | null = null; private tailBox: [number, number, number, number] | null = null; private frame = 0;
+  private rect = { left: 0, top: 0 }; private d = 1;
   private w = 0; private h = 0; private cursor: HTMLElement;
 
   constructor(private root: HTMLElement) {
     const mk = (n: string) => { const c = document.createElement('canvas'); c.className = n; root.append(c); return c; };
     this.c = { paper: mk('paper'), model: mk('model'), ink: mk('ink'), live: mk('live') };
     this.cursor = document.createElement('div'); this.cursor.className = 'tip'; root.append(this.cursor);
-    // Never use { desynchronized: true } here: on the Galaxy Tab S10 Ultra these see-through layers turn solid black.
-    for (const k of ['paper', 'model', 'ink', 'live'] as const) this.x[k] = this.c[k].getContext('2d')!;
+    // A see-through desynchronized canvas turns solid black on the Galaxy Tab S10 Ultra. Fast ink therefore uses an
+    // opaque one that shows the whole sheet itself, with the other layers hidden and copied in from `base`.
+    for (const k of ['paper', 'model', 'ink'] as const) this.x[k] = this.c[k].getContext('2d')!;
+    this.x.live = this.c.live.getContext('2d', this.fast ? { alpha: false, desynchronized: true } : undefined)!;
+    this.x.wet = this.wet.getContext('2d')!; this.x.base = this.base.getContext('2d', { alpha: false })!;
+    root.classList.toggle('fast', this.fast);
     root.addEventListener('pointerdown', this.down); root.addEventListener('pointermove', this.move);
+    root.addEventListener('pointerrawupdate', this.raw as EventListener); // pen samples as they arrive, not once per frame
     root.addEventListener('pointerup', this.up); root.addEventListener('pointercancel', this.cancel);
     root.addEventListener('pointerleave', () => { this.cursor.style.opacity = '0'; });
     root.addEventListener('contextmenu', (e) => e.preventDefault());
@@ -42,17 +51,32 @@ export class Sheet {
   show(slots: Slot[], cells: Cells, face: FaceId, keepUndo = false) {
     this.abandon(); this.slots = slots; this.cells = cells; this.face = face;
     if (!keepUndo) { this.undoStack = []; this.redoStack = []; }
-    const d = Math.min(3, window.devicePixelRatio || 1);
-    for (const k of ['paper', 'model', 'ink', 'live'] as const) {
-      const c = this.c[k], W = Math.round(this.w * d), H = Math.round(this.h * d);
+    const d = (this.d = Math.min(3, window.devicePixelRatio || 1));
+    for (const k of ['paper', 'model', 'ink', 'live', 'wet', 'base'] as const) {
+      const c = k === 'wet' || k === 'base' ? this[k] : this.c[k], W = Math.round(this.w * d), H = Math.round(this.h * d);
       if (c.width !== W || c.height !== H) { c.width = W; c.height = H; }
       this.x[k].setTransform(d, 0, 0, d, 0, 0);
     }
-    this.drawPaper(); this.drawModel(); this.drawInk();
+    this.drawPaper(false); this.drawModel(false); this.drawInk();
   }
+  /** Fast ink: flatten paper, model and finished ink into one opaque picture. */
+  private rebase() {
+    if (!this.w) return;
+    if (this.fast) {
+      const b = this.x.base; b.globalAlpha = 1; b.fillStyle = '#2c3835'; b.fillRect(0, 0, this.w, this.h);
+      const put = (k: 'paper' | 'model' | 'ink') => { b.globalAlpha = k === 'model' ? this.modelAlpha() : 1; b.drawImage(this.c[k], 0, 0, this.w, this.h); };
+      put('paper'); if (!this.comparing) put('model'); put('ink'); if (this.comparing) put('model'); b.globalAlpha = 1;
+    }
+    this.restore(0, 0, this.w, this.h);
+  }
+  private restore(x: number, y: number, w: number, h: number) {
+    const l = this.x.live, d = this.d;
+    if (this.fast) l.drawImage(this.base, x * d, y * d, w * d, h * d, x, y, w, h); else l.clearRect(x, y, w, h);
+  }
+  private modelAlpha() { const o = settings.overlay; return this.comparing || o === 'beside' ? 1 : Math.min(1, settings.strength + (o === 'outline' ? 0.3 : 0)); }
   private wipe(k: string) { this.x[k].clearRect(0, 0, this.w, this.h); }
 
-  drawPaper() {
+  drawPaper(flush = true) {
     const c = this.x.paper, l = this.layout, k = l.beside ? 2 : 1; this.wipe('paper');
     const tone = { rice: ['#f7f2e6', '#c8321f'], red: ['#b3261b', '#f3cf7a'], stele: ['#1d1c1a', '#a39c8c'] }[settings.paper];
     const m = 10; c.fillStyle = tone[0]; c.fillRect(l.x - m, l.y - m, l.cell * l.cols * k + m * 2, l.cell * l.rows + m * 2);
@@ -67,12 +91,13 @@ export class Sheet {
     }
     c.setLineDash([]);
     if (this.slots[this.current] && this.slots.length > 1) { const [x, y] = cellAt(l, this.current); c.globalAlpha = 0.9; c.lineWidth = 2.5; c.strokeRect(x + 1, y + 1, l.cell - 2, l.cell - 2); }
-    c.globalAlpha = 1;
+    c.globalAlpha = 1; if (flush) this.rebase();
   }
-  drawModel() {
+  drawModel(flush = true) { this.paintModel(); if (flush) this.rebase(); }
+  private paintModel() {
     const c = this.x.model, l = this.layout, o = settings.overlay; this.wipe('model');
     const el = this.c.model; el.classList.toggle('over', this.comparing);
-    el.style.opacity = String(this.comparing || o === 'beside' ? 1 : Math.min(1, settings.strength + (o === 'outline' ? 0.3 : 0)));
+    el.style.opacity = String(this.modelAlpha());
     if (o === 'none' && !this.comparing) return;
     c.fillStyle = c.strokeStyle = o === 'beside' && !this.comparing ? INK[settings.paper] : MODEL[settings.paper];
     this.slots.forEach((s, i) => {
@@ -86,11 +111,13 @@ export class Sheet {
   compare(on: boolean) { if (this.comparing !== on) { this.comparing = on; this.drawModel(); } }
 
   drawInk() {
-    const c = this.x.ink; this.wipe('ink'); this.wipe('live'); c.fillStyle = c.strokeStyle = INK[settings.paper];
+    const c = this.x.ink; this.wipe('ink'); c.fillStyle = c.strokeStyle = INK[settings.paper];
     this.slots.forEach((s, i) => { const [x, y] = cellAt(this.layout, i); for (const k of this.cells[s.key] ?? []) paintStroke(c, k, x, y, this.layout.cell); });
+    this.rebase();
   }
 
-  private local(e: PointerEvent): [number, number] { const r = this.root.getBoundingClientRect(); return [e.clientX - r.left, e.clientY - r.top]; }
+  // The position is measured once per touch: asking the browser for every sample would force a layout each time.
+  private local(e: PointerEvent): [number, number] { const r = this.rect; return [e.clientX - r.left, e.clientY - r.top]; }
   private allowed(e: PointerEvent) {
     if (e.pointerType !== 'touch') return true;
     return settings.fingers === 'always' || (settings.fingers === 'auto' && !settings.penSeen);
@@ -103,6 +130,7 @@ export class Sheet {
   }
 
   private down = (e: PointerEvent) => {
+    this.rect = this.root.getBoundingClientRect();
     if (e.pointerType === 'pen' && !settings.penSeen) { settings.penSeen = true; saveSettings(); }
     if (!this.allowed(e)) { this.onTouchIgnored(); return; }
     if (this.active) { if (e.pointerType === 'pen' && this.active.type === 'touch') this.abandon(); else return; }
@@ -112,34 +140,61 @@ export class Sheet {
     try { this.root.setPointerCapture(e.pointerId); } catch { /* pointer already gone */ }
     if (this.isEraser(e)) { this.rub = { id: e.pointerId, edit: { add: [], del: [] } }; this.erase(x, y); return; }
     const i = hitCell(this.layout, x, y); if (i < 0 || !this.slots[i]) return;
-    const [ox, oy] = cellAt(this.layout, i), l = this.x.live, s: Stroke = { w: settings.width, dry: settings.dry, p: [] };
-    l.fillStyle = l.strokeStyle = INK[settings.paper];
-    this.active = { id: e.pointerId, type: e.pointerType, slot: i, s, b: new StrokePainter(l, s.w, s.dry, ox, oy, this.layout.cell), last: e.timeStamp, ox, oy, speed: 0, lx: 0, ly: 0 };
+    const [ox, oy] = cellAt(this.layout, i), l = this.x.wet, s: Stroke = { w: settings.width, dry: settings.dry, p: [] };
+    this.wipe('wet'); for (const c of [l, this.x.live]) c.fillStyle = c.strokeStyle = INK[settings.paper];
+    this.cursor.style.opacity = '0';
+    this.active = { id: e.pointerId, type: e.pointerType, slot: i, s, b: new StrokePainter(l, s.w, s.dry, ox, oy, this.layout.cell), last: e.timeStamp, ox, oy, speed: 0, lx: 0, ly: 0, vx: 0, vy: 0, raw: false };
     if (i !== this.current) { this.current = i; this.drawPaper(); this.onSelect(i); }
-    this.point(e);
+    this.point(e); this.present();
   };
   private point(e: PointerEvent) {
     const a = this.active!, C = this.layout.cell, [px, py] = this.local(e);
     const x = (px - a.ox) / C, y = (py - a.oy) / C, dt = Math.max(0, e.timeStamp - a.last), first = !a.s.p.length;
     if (!first) a.speed += (Math.hypot(x - a.lx, y - a.ly) / Math.max(4, dt) * 1000 - a.speed) * 0.2;
+    if (!first && dt > 0) { const k = Math.min(1, dt / 12); a.vx += ((x - a.lx) / dt - a.vx) * k; a.vy += ((y - a.ly) / dt - a.vy) * k; }
     a.last = e.timeStamp; a.lx = x; a.ly = y;
     this.feed(x, y, first && e.pointerType !== 'pen' ? 0.25 : this.pressure(e, a.speed), dt);
   }
   private feed(x: number, y: number, p: number, dt: number) {
     const a = this.active!, r = (v: number, k: number) => Math.round(v * k) / k, q = [r(x, 1e4), r(y, 1e4), r(p, 1e3), r(dt, 10)];
-    a.s.p.push(...q); a.b.add(q[0], q[1], q[2], q[3]); // draw the rounded values, so a redraw is identical
+    a.s.p.push(...q); this.mark(q[0], q[1]); a.b.add(q[0], q[1], q[2], q[3]); // draw the rounded values, so a redraw is identical
   }
+  private static join(a: [number, number, number, number] | null, b: [number, number, number, number]): [number, number, number, number] {
+    return a ? [Math.min(a[0], b[0]), Math.min(a[1], b[1]), Math.max(a[2], b[2]), Math.max(a[3], b[3])] : b;
+  }
+  private box(x: number, y: number): [number, number, number, number] {
+    const a = this.active!, C = this.layout.cell, m = a.s.w * C * 0.8 + 4, px = a.ox + x * C, py = a.oy + y * C; return [px - m, py - m, px + m, py + m];
+  }
+  private mark(x: number, y: number) { this.dirty = Sheet.join(this.dirty, this.box(x, y)); }
+  /** Copies the changed area to the screen and draws a short tail to where the pen should be by the time it is shown. */
+  private present = () => {
+    cancelAnimationFrame(this.frame); this.frame = 0;
+    const a = this.active; if (!a) return;
+    let b = this.dirty; if (this.tailBox) b = Sheet.join(b, this.tailBox); this.dirty = null;
+    const ahead = this.fast ? 6 : 14, far = 0.12, dx = a.vx * ahead, dy = a.vy * ahead, k = Math.min(1, far / (Math.hypot(dx, dy) || 1));
+    const tx = a.lx + dx * k, ty = a.ly + dy * k;
+    if (b) {
+      const x = Math.max(0, Math.floor(b[0])), y = Math.max(0, Math.floor(b[1])), w = Math.min(this.w, Math.ceil(b[2])) - x, h = Math.min(this.h, Math.ceil(b[3])) - y, d = this.d;
+      if (w > 0 && h > 0) { this.restore(x, y, w, h); this.x.live.drawImage(this.wet, x * d, y * d, w * d, h * d, x, y, w, h); }
+    }
+    a.b.tail(this.x.live, tx, ty); this.tailBox = Sheet.join(this.box(a.lx, a.ly), this.box(tx, ty));
+  };
+  private samples(e: PointerEvent) {
+    const got = e.getCoalescedEvents?.() ?? []; for (const c of got.length ? got : [e]) this.point(c);
+    if (this.fast) this.present(); else if (!this.frame) this.frame = requestAnimationFrame(this.present);
+  }
+  private raw = (e: PointerEvent) => { const a = this.active; if (a?.id === e.pointerId) { a.raw = true; this.samples(e); } };
   private move = (e: PointerEvent) => {
+    if (this.active) { if (this.active.id === e.pointerId && !this.active.raw) this.samples(e); return; }
+    if (!this.rub) this.rect = this.root.getBoundingClientRect();
     const [x, y] = this.local(e);
     if (e.pointerType !== 'touch') {
       const d = this.layout.cell * (this.isEraser(e) ? 0.12 : settings.width), t = this.cursor.style;
-      t.opacity = this.active ? '0' : '1'; t.width = t.height = `${d}px`; t.transform = `translate(${x - d / 2}px,${y - d / 2}px)`;
+      t.opacity = '1'; t.width = t.height = `${d}px`; t.transform = `translate(${x - d / 2}px,${y - d / 2}px)`;
       this.cursor.classList.toggle('rub', this.isEraser(e));
     }
     const got = e.getCoalescedEvents?.() ?? [], list = got.length ? got : [e];
     if (this.rub?.id === e.pointerId) { for (const c of list) this.erase(...this.local(c)); return; }
-    if (this.active?.id !== e.pointerId) return;
-    for (const c of list) this.point(c);
   };
   private up = (e: PointerEvent) => {
     if (this.rub?.id === e.pointerId) { const d = this.rub.edit; this.rub = null; if (d.del.length) this.push(d, this.current); return; }
@@ -150,11 +205,12 @@ export class Sheet {
     }
     this.active = null;
     const [k, c] = [this.slots[a.slot].key, this.x.ink]; (this.cells[k] ??= []).push(a.s);
-    c.fillStyle = c.strokeStyle = INK[settings.paper]; paintStroke(c, a.s, a.ox, a.oy, this.layout.cell); this.wipe('live');
+    c.fillStyle = c.strokeStyle = INK[settings.paper]; paintStroke(c, a.s, a.ox, a.oy, this.layout.cell); this.settle();
     this.push({ add: [[k, a.s]], del: [] }, a.slot);
   };
   private cancel = (e: PointerEvent) => { if (this.active?.id === e.pointerId) this.abandon(); if (this.rub?.id === e.pointerId) this.up(e); };
-  private abandon() { this.active = null; if (this.w) this.wipe('live'); }
+  private abandon() { const was = this.active; this.active = null; if (was) this.settle(); }
+  private settle() { cancelAnimationFrame(this.frame); this.frame = 0; this.dirty = this.tailBox = null; this.rebase(); }
 
   private erase(x: number, y: number) {
     const C = this.layout.cell; let hit = false;

@@ -21,7 +21,8 @@
   </nav>
 </header>
 <main id="main">
-  <aside id="tools" aria-label="Writing tools">
+  <aside id="side">
+  <div id="tools" role="group" aria-label="Writing tools">
     <div class="seg" id="overlay" role="radiogroup" aria-label="Model overlay">
       <button data-v="trace" role="radio"><b lang="zh-Hant">描</b>Trace</button>
       <button data-v="outline" role="radio"><b lang="zh-Hant">鉤</b>Outline</button>
@@ -30,18 +31,18 @@
     </div>
     <label class="slide" id="strength-row">Model strength<input id="strength" type="range" min="0.08" max="0.9" step="0.02"></label>
     <label class="slide">Brush size<input id="width" type="range" min="0.04" max="0.32" step="0.01"></label>
-    <div class="pair"><button id="undo">Undo</button><button id="redo">Redo</button></div>
-    <div class="pair"><button id="rub" aria-pressed="false">Eraser</button><button id="clear">Clear</button></div>
+    <div class="pair"><button id="undo">Undo</button><button id="redo">Redo</button><button id="rub" aria-pressed="false">Eraser</button><button id="clear">Clear</button></div>
     <button id="compare" class="wide">Hold to compare</button>
     <div class="seg small" id="rows" role="radiogroup" aria-label="Characters per column"></div>
     <button id="drill" class="wide" aria-pressed="false">Repeat one character</button>
+  </div>
+  <section id="panel" aria-label="Meaning"></section>
+  <footer id="pager"><span id="where"></span><button id="prev">Back</button><button id="save">Save to My work</button><button id="next" class="go">Next</button></footer>
   </aside>
   <section id="stage">
     <div id="sheet" aria-label="Writing surface"></div>
     <p id="wait" role="status" hidden></p>
-    <footer id="pager"><button id="prev">Back</button><span id="where"></span><button id="save">Save to My work</button><button id="next" class="go">Next</button></footer>
   </section>
-  <aside id="panel" aria-label="Meaning"></aside>
 </main>
 <dialog id="dlg"><div id="dlg-body"></div></dialog>
 <p id="toast" role="status" aria-live="polite"></p>

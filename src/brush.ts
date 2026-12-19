@@ -39,6 +39,13 @@ export class StrokePainter {
 
   end() { if (this.n > 1) this.curve(this.mx, this.my, this.sx, this.sy, this.sx, this.sy, this.r, this.r); }
 
+  /** Draws from the settled ink to where the pen is now, on another canvas and without changing this stroke. */
+  tail(ctx: CanvasRenderingContext2D, x: number, y: number) {
+    if (!this.n) return;
+    const t: StrokePainter = Object.assign(Object.create(StrokePainter.prototype), this); t.ctx = ctx;
+    t.curve(t.mx, t.my, t.sx, t.sy, x, y, t.r, t.r);
+  }
+
   private dot(x: number, y: number, r: number) {
     const c = this.ctx; c.beginPath(); c.arc(this.ox + x * this.cell, this.oy + y * this.cell, Math.max(0.4, r * this.cell), 0, 7); c.fill();
   }
